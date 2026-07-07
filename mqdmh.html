@@ -1,0 +1,1030 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="اصول توسعه وب MVC در جاوا از طریق مثال‌ها">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/fa-java-web-mvc-mai-2006/mqdmh.html">
+      
+      
+        <link rel="prev" href="index.html">
+      
+      
+        <link rel="next" href="bzrhy-mwrd-stfdh-dr-yn-snd.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>1. مقدمه - اصول توسعه وب MVC در جاوا از طریق مثال‌ها</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "اصول توسعه وب MVC در جاوا از طریق مثال‌ها";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#1" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="اصول توسعه وب MVC در جاوا از طریق مثال‌ها" class="md-header__button md-logo" aria-label="اصول توسعه وب MVC در جاوا از طریق مثال‌ها" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            اصول توسعه وب MVC در جاوا از طریق مثال‌ها
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              1. مقدمه
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="تغییر به حالت تاریک"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="تغییر به حالت تاریک" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="به حالت روشن بروید"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="به حالت روشن بروید" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/fa-java-web-mvc-mai-2006" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="اصول توسعه وب MVC در جاوا از طریق مثال‌ها" class="md-nav__button md-logo" aria-label="اصول توسعه وب MVC در جاوا از طریق مثال‌ها" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    اصول توسعه وب MVC در جاوا از طریق مثال‌ها
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/fa-java-web-mvc-mai-2006" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    خوش آمدید
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+      <a href="mqdmh.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. مقدمه
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="bzrhy-mwrd-stfdh-dr-yn-snd.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. ابزارهای مورد استفاده در این سند
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="mbny-twsh-wb-b-jw.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. مبانی توسعه وب با جاوا
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="twsh-mvc-mdl-nm-khntrlkhnndh.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. توسعه MVC (مدل–نما–کنترل‌کننده)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-1.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. برنامه وب MVC [personne] – نسخه ۱
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. برنامه وب MVC [personne] – نسخه ۲
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-3.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. برنامه وب MVC [personne] – نسخه ۳
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="khtbkhnh-tg-jstl.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. کتابخانه تگ JSTL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-4.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. برنامه وب MVC [personne] – نسخه ۴
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-5.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. برنامه وب MVC [personne] – نسخه ۵
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-6.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. برنامهٔ وب MVC [personne] – نسخهٔ ۶
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-7.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12. برنامه وب MVC [personne] – نسخه ۷
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-8.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13. برنامه وب MVC [personne] – نسخه ۸
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-dr-mmry-shlyh---mthl-1.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. برنامهٔ وب MVC در معماری سه‌لایه – مثال ۱
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="spryng-ioc.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15. اسپرینگ IoC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-dr-mmry-shlyh---mthl-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    16. برنامه وب MVC در معماری سه‌لایه – مثال ۲
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-dr-mmry-shlyh---mthl-3---smnh-mdyryt-pygh-ddh-fyrbrd.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    17. برنامه وب MVC در معماری سه‌لایه – مثال ۳ – سامانه مدیریت پایگاه داده فایربرد
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="plykhyshn-wb-mvc-dr-mmry-shlyh---mthl-4-pstgrs.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    18. اپلیکیشن وب MVC در معماری سه‌لایه – مثال ۴، پست‌گرس
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-dr-mmry-shlyh---mthl-5-mysql.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19. برنامه وب MVC در معماری سه‌لایه – مثال ۵، MySQL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="plykhyshn-wb-mvc-dr-mmry-shlyh---mthl-6-sql-srwr-khsprs.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    20. اپلیکیشن وب MVC در معماری سه‌لایه – مثال ۶، SQL سرور اکسپرس
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ntyjhgyry.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    21. نتیجه‌گیری
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="khd-mqlh.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    22. کد مقاله
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="1">1. <span style="color: #365f91">مقدمه</span></h1>
+<p><bdi dir="ltr" class="odt-ltr-term">PDF</bdi> برای این سند در |<a href="https://1drv.ms/b/c/f53a919f43d27eb5/IQBbuJ20vOM_SLfDNar727LKAYsG1vUUo0rtQ6--BYgt3Fk?e=gzHtaq"><bdi dir="ltr" class="odt-ltr-term">ICI</bdi></a>| موجود است.</p>
+<p>مثال‌های این سند در |<a href="https://1drv.ms/u/c/f53a919f43d27eb5/IQDEvAMQ2NjvSIlUJsy7aMBUAaJHjDvQoCb6qVamHCfegM4?e=5TbWm0"><bdi dir="ltr" class="odt-ltr-term">ICI</bdi></a>| موجود است.</p>
+<p>هدف در اینجا بررسی اصول اولیه برنامه‌نویسی وب <bdi dir="ltr" class="odt-ltr-term">MVC</bdi> در جاوا با استفاده از سرولت‌ها و صفحات <bdi dir="ltr" class="odt-ltr-term">JSP</bdi> است. پس از خواندن این سند و آزمایش مثال‌ها، خواننده باید مفاهیم اساسی برنامه‌نویسی وب در جاوا را درک کرده باشد.</p>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<p>برای درک کامل تمرین‌های ارائه‌شده، سند [<a href="https://stahe.github.io/fa-servlets-java-juin-2002/"><u><span style="color: #0563c1">مقدمه‌ای بر برنامه‌نویسی وب با جاوا و صفحات <bdi dir="ltr" class="odt-ltr-term">Servlet</bdi> و <bdi dir="ltr" class="odt-ltr-term">JSP</bdi> (۲۰۰۲)</span></u></a>] ممکن است مفید باشد. مطالبی که در ابتدای برخی بخش‌ها به‌عنوان مطالعهٔ پیشنهادی ذکر شده، به این مقاله اشاره دارد. از این پس به این سند [<bdi dir="ltr" class="odt-ltr-term">ref1</bdi>] گفته خواهد شد.</p>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+<p>این سند را می‌توان به روش‌های مختلفی استفاده کرد:</p>
+<ol>
+<li>می‌توانید ابزارها را نصب کرده، کد را از وب‌سایتی که در این سند به آن لینک شده است دانلود کنید و تست‌های پیشنهادی را انجام دهید. یک مبتدی از چنین رویکردی هیچ سودی نخواهد برد. با این حال، یک توسعه‌دهنده باتجربه می‌تواند این کار را انجام دهد اگر صرفاً به آزمایش محیط توسعه <bdi dir="ltr" class="odt-ltr-term">Eclipse / WTP</bdi> علاقه‌مند باشد.</li>
+</ol>
+<ol start="2">
+  <li>ابزارها را نصب کنید، راهنما را دنبال کنید و با کپی و پیست از این سند، تست‌های پیشنهادی را انجام دهید. سند [<bdi dir="ltr" class="odt-ltr-term">ref1</bdi>] را نخوانید. با ادامه دادن به این روش، شما شروع به یادگیری مبانی توسعه وب خواهید کرد، اما برخی نکات مبهم باقی خواهند ماند یا مانند «جادوی سیاه» به نظر خواهند رسید. این یک رویکرد قابل قبول است اگر می‌خواهید پیشرفت سریعی داشته باشید، با این نیت که بعداً، هنگام نوشتن برنامه خود و شاید با استفاده از یک سند مرجع دیگر به غیر از [<bdi dir="ltr" class="odt-ltr-term">ref1</bdi>]، عمیق‌تر به موضوع بپردازید.
+  </li>
+  <li>شما همانند روش ۲ عمل می‌کنید، اما هرگاه به شما توصیه شد، سند [<bdi dir="ltr" class="odt-ltr-term">ref1</bdi>] را می‌خوانید. این روش کندتر، برخی از جنبه‌های نامشخص یا «جادویی» روش ۲ را روشن می‌کند، اما شما را برای کار مستقل به خوبی آماده نمی‌کند، زیرا کدی که با کپی و پیست به دست آمده، لزوماً به طور کامل قابل درک نخواهد بود.
+  </li>
+  <li>ما همانند مورد ۳ عمل می‌کنیم، اما تمام کدها را خودمان تایپ می‌کنیم. این روش به وضوح طولانی‌تر و خسته‌کننده‌تر است، اما بسیار مؤثر است. برای تایپ کردن کد، باید آن را بخوانید، که این امر مستلزم توجه به کد و در نتیجه، شروع به درک آن می‌کند. این رونویسی دستی به ندرت عاری از خطا خواهد بود. این خطاها که توسط ابزارهای مختلف اکلیپس علامت‌گذاری می‌شوند، خواننده را وادار می‌کنند تا کد نوشته‌شده خود را به چالش بکشد و در نتیجه آن را بهتر درک کند.
+  </li>
+</ol>
+
+<p>این سند تا حد زیادی بر اساس مقاله‌ای با عنوان «توسعه وب جاوا با اکلیپس و تام‌کت» است که در ژانویه ۲۰۰۵ منتشر شده و در آدرس [<bdi dir="ltr" class="odt-ltr-term">http://tahe.developpez.com/java/eclipse/</bdi>] در دسترس است. افزودنی‌های آن سند به شرح زیر است:</p>
+<ul>
+  <li>استفاده از افزونه <bdi dir="ltr" class="odt-ltr-term">Eclipse WTP</bdi> برای توسعه برنامه‌های وب،
+  </li>
+  <li>بازسازی سند برای تأکید بر معماری سه‌لایه <bdi dir="ltr" class="odt-ltr-term">MVC</bdi>، که در سند اصلی به سختی به آن پرداخته شده بود،
+  </li>
+  <li>یک مثال از یک برنامه وب سه‌لایه <bdi dir="ltr" class="odt-ltr-term">MVC</bdi> که از داده‌های <bdi dir="ltr" class="odt-ltr-term">SGBD</bdi> استفاده می‌کند.
+  </li>
+</ul>
+
+<p>یک برنامه وب سه‌لایه ساختار زیر را دارد:</p>
+<table dir="rtl" class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><img src="images/10000000000007870000015A6AA8AA07.png" width="680" height="122" style="display:inline-block; margin:4px;width:17.997cm;height:3.23cm;" class="odt-zoomable" data-zoom-src="images/10000000000007870000015A6AA8AA07.png" /></td></tr></table>
+
+<ul>
+  <li>لایه [dao] دسترسی به داده‌ها را مدیریت می‌کند، که اغلب داده‌های پایدار درون یک <bdi dir="ltr" class="odt-ltr-term">SGBD</bdi> هستند. با این حال، این داده‌ها ممکن است از حسگرها، شبکه و غیره نیز منشأ بگیرند.
+  </li>
+  <li>لایه [<bdi dir="ltr" class="odt-ltr-term">metier</bdi>] الگوریتم‌های «کسب‌وکار» برنامه را پیاده‌سازی می‌کند. این لایه از هر نوع رابط کاربری مستقل است. بنابراین باید قابل استفاده با رابط کنسول، رابط وب یا رابط کلاینت غنی باشد. از این رو باید امکان تست آن خارج از رابط وب، و به ویژه با استفاده از رابط کنسول وجود داشته باشد. این معمولاً پایدارترین لایه معماری است. این لایه در صورت تغییر رابط کاربری یا تغییر روش دسترسی به داده‌های مورد نیاز برای عملکرد برنامه، تغییر نمی‌کند. 
+  </li>
+  <li>لایه [web]، رابط وبی است که به کاربر اجازه می‌دهد برنامه را کنترل کرده و اطلاعات را از آن دریافت کند.
+  </li>
+</ul>
+
+<p>مقاله [<bdi dir="ltr" class="odt-ltr-term">http://tahe.developpez.com/java/eclipse/</bdi>] تنها نمونه‌هایی از برنامه‌های وب را ارائه می‌دهد که به لایه [web] محدود شده‌اند. در اینجا، ما یک مثال با استفاده از هر سه لایه ارائه می‌دهیم.</p>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        این آموزش دوره، نوشته شده توسط <strong>سرگئه تاه</strong>، تحت شرایط مجوز Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported</em> در دسترس عموم قرار گرفته است.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,1286 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="اصول توسعه وب MVC در جاوا از طریق مثال‌ها">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/fa-java-web-mvc-mai-2006/khtbkhnh-tg-jstl.html">
+      
+      
+        <link rel="prev" href="brnmh-wb-mvc-personne---nskhh-3.html">
+      
+      
+        <link rel="next" href="brnmh-wb-mvc-personne---nskhh-4.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>8. کتابخانه تگ JSTL - اصول توسعه وب MVC در جاوا از طریق مثال‌ها</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "اصول توسعه وب MVC در جاوا از طریق مثال‌ها";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#8-jstl" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="اصول توسعه وب MVC در جاوا از طریق مثال‌ها" class="md-header__button md-logo" aria-label="اصول توسعه وب MVC در جاوا از طریق مثال‌ها" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            اصول توسعه وب MVC در جاوا از طریق مثال‌ها
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              8. کتابخانه تگ JSTL
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="تغییر به حالت تاریک"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="تغییر به حالت تاریک" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="به حالت روشن بروید"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="به حالت روشن بروید" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/fa-java-web-mvc-mai-2006" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="اصول توسعه وب MVC در جاوا از طریق مثال‌ها" class="md-nav__button md-logo" aria-label="اصول توسعه وب MVC در جاوا از طریق مثال‌ها" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    اصول توسعه وب MVC در جاوا از طریق مثال‌ها
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/fa-java-web-mvc-mai-2006" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    خوش آمدید
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="mqdmh.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. مقدمه
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="bzrhy-mwrd-stfdh-dr-yn-snd.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. ابزارهای مورد استفاده در این سند
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="mbny-twsh-wb-b-jw.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. مبانی توسعه وب با جاوا
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="twsh-mvc-mdl-nm-khntrlkhnndh.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. توسعه MVC (مدل–نما–کنترل‌کننده)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-1.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. برنامه وب MVC [personne] – نسخه ۱
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. برنامه وب MVC [personne] – نسخه ۲
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-3.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. برنامه وب MVC [personne] – نسخه ۳
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. کتابخانه تگ JSTL
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="khtbkhnh-tg-jstl.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. کتابخانه تگ JSTL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#801" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.0.1. مقدمه
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#802-jstl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.0.2. نصب و بررسی کتابخانه JSTL
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#803-jstl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.0.3. استفاده از JSTL در یک برنامه وب
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-4.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. برنامه وب MVC [personne] – نسخه ۴
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-5.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. برنامه وب MVC [personne] – نسخه ۵
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-6.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. برنامهٔ وب MVC [personne] – نسخهٔ ۶
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-7.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12. برنامه وب MVC [personne] – نسخه ۷
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-8.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13. برنامه وب MVC [personne] – نسخه ۸
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-dr-mmry-shlyh---mthl-1.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. برنامهٔ وب MVC در معماری سه‌لایه – مثال ۱
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="spryng-ioc.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15. اسپرینگ IoC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-dr-mmry-shlyh---mthl-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    16. برنامه وب MVC در معماری سه‌لایه – مثال ۲
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-dr-mmry-shlyh---mthl-3---smnh-mdyryt-pygh-ddh-fyrbrd.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    17. برنامه وب MVC در معماری سه‌لایه – مثال ۳ – سامانه مدیریت پایگاه داده فایربرد
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="plykhyshn-wb-mvc-dr-mmry-shlyh---mthl-4-pstgrs.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    18. اپلیکیشن وب MVC در معماری سه‌لایه – مثال ۴، پست‌گرس
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-dr-mmry-shlyh---mthl-5-mysql.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19. برنامه وب MVC در معماری سه‌لایه – مثال ۵، MySQL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="plykhyshn-wb-mvc-dr-mmry-shlyh---mthl-6-sql-srwr-khsprs.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    20. اپلیکیشن وب MVC در معماری سه‌لایه – مثال ۶، SQL سرور اکسپرس
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ntyjhgyry.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    21. نتیجه‌گیری
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="khd-mqlh.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    22. کد مقاله
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="8-jstl">8. <span style="color: #365f91">کتابخانه تگ <bdi dir="ltr" class="odt-ltr-term">JSTL</bdi></span></h1>
+<h3 id="801">8.0.1. <span style="color: #4f81bd">مقدمه</span></h3>
+<p>ویوی [<bdi dir="ltr" class="odt-ltr-term">erreurs.jsp</bdi>] را در نظر بگیرید که فهرستی از خطاها را نمایش می‌دهد:</p>
+<p><img src="images/100000000000019D000000E0A74E030E.png" width="289" height="157" style="width:7.65cm;height:4.15cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000019D000000E0A74E030E.png" /></p>
+<p>راه‌های مختلفی برای نوشتن چنین صفحه‌ای وجود دارد. در اینجا، ما تنها به بخشی که مربوط به نمایش خطاها است، می‌پردازیم. یک راه‌حل ممکن، استفاده از کد جاوا است، همان‌طور که انجام شده است:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@ </span><span style="color:#3f7f7f">page </span><span style="color:#7f007f">language</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;java&quot; </span><span style="color:#7f007f">contentType</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;text/html; charset=ISO-8859-1&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#2a00ff">    </span><span style="color:#7f007f">pageEncoding</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;ISO-8859-1&quot;</span><span style="color:#bf5f3f">%&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;!</span><span style="color:#3f7f7f">DOCTYPE </span><span style="color:#000080">HTML </span><span style="color:#808080">PUBLIC </span><span style="color:#000080">&quot;-//W3C//DTD HTML 4.01 Transitional//EN&quot;</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@ </span><span style="color:#3f7f7f">page </span><span style="color:#7f007f">import</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;java.util.ArrayList&quot; </span><span style="color:#bf5f3f">%&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;%</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// استخراج داده‌ها از مدل</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  ArrayList erreurs=(ArrayList)request.getAttribute(</span><span style="color:#2a00ff">&quot;erreurs&quot;</span><span style="color:#000000">); </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  String lienRetourFormulaire=(String)request.getAttribute(</span><span style="color:#2a00ff">&quot;lienRetourFormulaire&quot;</span><span style="color:#000000">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">%&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">html</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">head</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">title</span><span style="color:#008080">&gt;</span><span style="color:#000000">Personne</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">title</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">head</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">body</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">h2</span><span style="color:#008080">&gt;</span><span style="color:#000000">Les erreurs suivantes se sont produites</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">h2</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">ul</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#bf5f3f">&lt;%</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">          </span><span style="font-weight:bold;color:#7f0055">for</span><span style="color:#000000">(</span><span style="font-weight:bold;color:#7f0055">int</span><span style="color:#000000"> i=0;i&lt;erreurs.size();i++){</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            out.println(</span><span style="color:#2a00ff">&quot;&lt;li&gt;&quot;</span><span style="color:#000000"> + (String) erreurs.get(i) + </span><span style="color:#2a00ff">&quot;&lt;/li&gt;\n&quot;</span><span style="color:#000000">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        }//برای</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#bf5f3f">%&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">ul</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">br</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">form </span><span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;frmPersonne&quot; </span><span style="color:#7f007f">method</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;post&quot;</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">input </span><span style="color:#7f007f">type</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;hidden&quot; </span><span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;action&quot; </span><span style="color:#7f007f">value</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;retourFormulaire&quot;</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">form</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">a </span><span style="color:#7f007f">href</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;javascript:document.frmPersonne.submit();&quot;</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#bf5f3f">&lt;%=</span><span style="color:#000000"> lienRetourFormulaire </span><span style="color:#bf5f3f">%&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">a</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">body</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">html</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+</code></pre></div>
+
+<p>صفحه <bdi dir="ltr" class="odt-ltr-term">JSP</bdi> لیست خطاها را از درخواست دریافت می‌کند (خط ۸) و آن را با استفاده از یک حلقه جاوا نمایش می‌دهد (خطوط ۱۹–۲۳). این صفحه کد <bdi dir="ltr" class="odt-ltr-term">HTML</bdi> را با کد جاوا ترکیب می‌کند، که اگر قرار باشد صفحه توسط یک طراح گرافیک که معمولاً کد جاوا را درک نمی‌کند نگهداری شود، می‌تواند مشکل‌ساز باشد. برای جلوگیری از این ترکیب، از کتابخانه‌های تگ استفاده می‌شود که امکانات جدیدی را برای صفحات <bdi dir="ltr" class="odt-ltr-term">JSP</bdi> به ارمغان می‌آورند. با کتابخانه تگ <bdi dir="ltr" class="odt-ltr-term">JSTL</bdi> (کتابخانه تگ استاندارد جاوا)، نمای قبلی به شکل زیر درمی‌آید:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@ </span><span style="color:#3f7f7f">page </span><span style="color:#7f007f">language</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;java&quot; </span><span style="color:#7f007f">contentType</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;text/html; charset=ISO-8859-1&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#2a00ff">    </span><span style="color:#7f007f">pageEncoding</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;ISO-8859-1&quot;</span><span style="color:#bf5f3f">%&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;!</span><span style="color:#3f7f7f">DOCTYPE </span><span style="color:#000080">HTML </span><span style="color:#808080">PUBLIC </span><span style="color:#000080">&quot;-//W3C//DTD HTML 4.01 Transitional//EN&quot;</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@ </span><span style="color:#3f7f7f">taglib </span><span style="color:#7f007f">uri</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;/WEB-INF/c.tld&quot; </span><span style="color:#7f007f">prefix</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;c&quot; </span><span style="color:#bf5f3f">%&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">html</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">head</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">title</span><span style="color:#008080">&gt;</span><span style="color:#000000">Personne</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">title</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">head</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">body</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">h2</span><span style="color:#008080">&gt;</span><span style="color:#000000">Les erreurs suivantes se sont produites</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">h2</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">ul</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">c:forEach </span><span style="color:#7f007f">var</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;erreur&quot; </span><span style="color:#7f007f">items</span><span style="color:#000000">=</span>&quot;<span style="color:#000000">${erreurs}</span>&quot;<span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">li</span><span style="color:#008080">&gt;</span><span style="color:#000000">${erreur}</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">li</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">c:forEach</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">ul</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">br</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">form </span><span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;frmPersonne&quot; </span><span style="color:#7f007f">method</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;post&quot;</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">input </span><span style="color:#7f007f">type</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;hidden&quot; </span><span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;action&quot; </span><span style="color:#7f007f">value</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;retourFormulaire&quot;</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">form</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">a </span><span style="color:#7f007f">href</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;javascript:document.frmPersonne.submit();&quot;</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      ${lienRetourFormulaire}</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">a</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">body</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">html</span><span style="color:#008080">&gt;</span></span></span>
+</code></pre></div>
+
+<p>تگ (خط ۴)</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>&lt;%@ taglib uri=&quot;/WEB-INF/c.tld&quot; prefix=&quot;c&quot; %&gt;
+</code></pre></div>
+<p>نشان‌دهنده استفاده از یک کتابخانه تگ است که در فایل [/<bdi dir="ltr" class="odt-ltr-term">WEB-INF/c.tld</bdi>] تعریف شده است. این تگ‌ها در کد صفحه استفاده خواهند شد و با حرف <strong>c</strong> (<bdi dir="ltr" class="odt-ltr-term">prefix</bdi>=&quot;c&quot;) پیش‌وندگذاری می‌شوند. هر پیش‌وند دلخواهی را می‌توان استفاده کرد. در اینجا، <strong>c</strong> مخفف [<bdi dir="ltr" class="odt-ltr-term">core</bdi>] است. پیش‌وندها امکان استفاده از کتابخانه‌های تگی را فراهم می‌کنند که ممکن است برای برخی تگ‌ها نام یکسانی داشته باشند. استفاده از پیش‌وند هرگونه ابهام را برطرف می‌کند. صفحه جدید <strong>دیگر</strong> در دو مکانی که قبلاً کد جاوا داشت، <strong>حاوی کد جاوا نیست</strong>:</p>
+<ul>
+  <li>بازیابی قالب برای صفحه [<bdi dir="ltr" class="odt-ltr-term">erreurs, lienRetourFormulaire</bdi>] (بخش حذف شده)
+  </li>
+  <li>نمایش لیست خطاها (خطوط ۱۳–۱۵)
+  </li>
+</ul>
+
+<p>حلقه نمایش خطا با کد زیر جایگزین شده است:</p>
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">c:forEach </span><span style="color:#7f007f">var</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;erreur&quot; </span><span style="color:#7f007f">items</span><span style="color:#000000">=</span>&quot;<span style="color:#000000">${erreurs}</span>&quot;<span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">li</span><span style="color:#008080">&gt;</span><span style="color:#000000">${erreur}</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">li</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">c:forEach</span><span style="color:#008080">&gt;</span></span></span>
+</code></pre></div>
+
+<ul>
+  <li>تگ <b>&lt;<bdi dir="ltr" class="odt-ltr-term">forEach</bdi>&gt; </b>برای جدا کردن یک حلقه استفاده می‌شود
+  </li>
+  <li>نشانه <b>${<bdi dir="ltr" class="odt-ltr-term">variable</bdi>} </b>برای نوشتن مقدار یک متغیر استفاده می‌شود
+  </li>
+</ul>
+
+<p>تگ <strong>&lt;<bdi dir="ltr" class="odt-ltr-term">forEach</bdi>&gt;</strong> در اینجا دو ویژگی دارد:</p>
+<ul>
+  <li><b><bdi dir="ltr" class="odt-ltr-term">items</bdi>=&quot;${<bdi dir="ltr" class="odt-ltr-term">errors</bdi>}&quot; </b>مجموعهٔ اشیایی را که باید روی آن‌ها حلقه‌زنی شود مشخص می‌کند. در اینجا، این مجموعه شیء <b><bdi dir="ltr" class="odt-ltr-term">errors</bdi></b> است. این در کجا یافت می‌شود؟ صفحه <bdi dir="ltr" class="odt-ltr-term">JSP</bdi> به‌طور متوالی و به ترتیب زیر به دنبال صفتی به نام &quot;<bdi dir="ltr" class="odt-ltr-term">errors</bdi>&quot; می‌گردد:
+    <ul>
+      <li>شیء [<bdi dir="ltr" class="odt-ltr-term">request</bdi>]، که نمایانگر درخواستی است که توسط کنترل‌کننده ارسال شده است: <b><bdi dir="ltr" class="odt-ltr-term">request.getAttribute</bdi>(&quot;<bdi dir="ltr" class="odt-ltr-term">errors</bdi>&quot;)</b>
+      </li>
+      <li>شیء [<bdi dir="ltr" class="odt-ltr-term">session</bdi>]، که نمایانگر جلسه (<bdi dir="ltr" class="odt-ltr-term">session</bdi>) مشتری است: <b><bdi dir="ltr" class="odt-ltr-term">session.getAttribute</bdi>(&quot;<bdi dir="ltr" class="odt-ltr-term">errors</bdi>&quot;)</b>
+      </li>
+      <li>شیء [<bdi dir="ltr" class="odt-ltr-term">application</bdi>]، که نمایانگر زمینهٔ برنامهٔ وب است: <b><bdi dir="ltr" class="odt-ltr-term">application.getAttribute</bdi>(&quot;<bdi dir="ltr" class="odt-ltr-term">errors</bdi>&quot;)</b>
+      </li>
+    </ul>
+  </li>
+</ul>
+
+<p>مجموعه‌ای که توسط ویژگی <code>**items</code>** به آن اشاره می‌شود می‌تواند اشکال مختلفی داشته باشد: <bdi dir="ltr" class="odt-ltr-term">tableau</bdi>، <bdi dir="ltr" class="odt-ltr-term">ArrayList</bdi>، یک شیء که رابط <bdi dir="ltr" class="odt-ltr-term">List</bdi> را پیاده‌سازی می‌کند، و غیره.</p>
+<ul>
+  <li>از<b> var=&quot;<bdi dir="ltr" class="odt-ltr-term">error</bdi>&quot; </b>برای اختصاص نام به عنصر فعلی مجموعه در حال پردازش استفاده می‌شود. حلقه &lt;<bdi dir="ltr" class="odt-ltr-term">forEach</bdi>&gt; به طور متوالی برای هر عنصر از مجموعه <b><bdi dir="ltr" class="odt-ltr-term">items</bdi></b> اجرا خواهد شد. بنابراین، در داخل حلقه، به عنصر مجموعه که در حال پردازش است، در اینجا به عنوان <b><bdi dir="ltr" class="odt-ltr-term">error</bdi></b> اشاره می‌شود.
+  </li>
+</ul>
+
+<p>نشانه‌گذاری <strong>${<bdi dir="ltr" class="odt-ltr-term">erreur</bdi>}</strong> مقدار متغیر <strong>&#x27;<bdi dir="ltr" class="odt-ltr-term">erreur</bdi>&#x27;</strong> را در متن درج می‌کند. این متغیر لزوماً یک رشته نیست. <bdi dir="ltr" class="odt-ltr-term">JSTL</bdi> از روش <strong><bdi dir="ltr" class="odt-ltr-term">erreur.toString</bdi>()</strong> برای درج مقدار متغیر <strong>&#x27;<bdi dir="ltr" class="odt-ltr-term">erreur</bdi>&#x27;</strong> استفاده می‌کند. به جای نشانه <strong>${<bdi dir="ltr" class="odt-ltr-term">error</bdi>}</strong>، می‌توانید از تگ <strong>&lt;<bdi dir="ltr" class="odt-ltr-term">c:out value</bdi>=&quot;${<bdi dir="ltr" class="odt-ltr-term">error</bdi>}&quot;/&gt;</strong> نیز استفاده کنید.</p>
+<p>بازگردیم به مثال نمایش خطاها:</p>
+<ul>
+  <li>کنترل‌کننده یک <bdi dir="ltr" class="odt-ltr-term">ArrayList</bdi> از پیام‌های خطا را در درخواستی که به صفحه <bdi dir="ltr" class="odt-ltr-term">JSP</bdi> ارسال می‌شود، درج خواهد کرد، یعنی یک <bdi dir="ltr" class="odt-ltr-term">ArrayList</bdi> از اشیاء <bdi dir="ltr" class="odt-ltr-term">String:</bdi> <b><bdi dir="ltr" class="odt-ltr-term">request.setAttribute</bdi>(&quot;<bdi dir="ltr" class="odt-ltr-term">errors</bdi>&quot;, <bdi dir="ltr" class="odt-ltr-term">errors</bdi>) </b>که در آن <b><bdi dir="ltr" class="odt-ltr-term">errors</bdi> </b>همان <bdi dir="ltr" class="odt-ltr-term">ArrayList</bdi> است؛
+  </li>
+  <li>به دلیل ویژگی <b>`<bdi dir="ltr" class="odt-ltr-term">items</bdi>=&quot;${<bdi dir="ltr" class="odt-ltr-term">errors</bdi>}&quot;`</b>، صفحه `<bdi dir="ltr" class="odt-ltr-term">JSP</bdi>` به دنبال ویژگی‌ای به نام <b>`<bdi dir="ltr" class="odt-ltr-term">errors</bdi></b>` در <b>درخواست</b>، <b>جلسه </b>و <b>برنامه </b>خواهد گشت. این متغیر آن را در درخواست پیدا می‌کند: <b><bdi dir="ltr" class="odt-ltr-term">request.getAttribute</bdi>(&quot;<bdi dir="ltr" class="odt-ltr-term">errors</bdi>&quot;) </b>مقدار <bdi dir="ltr" class="odt-ltr-term">ArrayList</bdi> را که توسط کنترلر در درخواست قرار داده شده است، بازمی‌گرداند؛
+  </li>
+  <li>بنابراین متغیر <bdi dir="ltr" class="odt-ltr-term">erreur</bdi> از ویژگی <b>var=&quot;<bdi dir="ltr" class="odt-ltr-term">error</bdi>&quot; </b>به عنصر جاری <bdi dir="ltr" class="odt-ltr-term">ArrayList</bdi>، یعنی یک شیء <bdi dir="ltr" class="odt-ltr-term">String</bdi>، اشاره خواهد کرد. متد <b><bdi dir="ltr" class="odt-ltr-term">erreur.toString</bdi>() </b>مقدار این <bdi dir="ltr" class="odt-ltr-term">String</bdi> – در این مورد، یک پیام خطا – را در جریان <bdi dir="ltr" class="odt-ltr-term">HTML</bdi> صفحه وارد می‌کند.
+  </li>
+</ul>
+
+<p>ابجه‌ها در مجموعه‌ای که توسط تگ &lt;<bdi dir="ltr" class="odt-ltr-term">forEach</bdi>&gt; پردازش می‌شوند ممکن است پیچیده‌تر از رشته‌های کاراکتری ساده باشند. بیایید مثال یک صفحه <bdi dir="ltr" class="odt-ltr-term">JSP</bdi> را در نظر بگیریم که فهرستی از مقالات را نمایش می‌دهد:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
+<span class="normal"><a href="#__codelineno-1-2">2</a></span>
+<span class="normal"><a href="#__codelineno-1-3">3</a></span>
+<span class="normal"><a href="#__codelineno-1-4">4</a></span>
+<span class="normal"><a href="#__codelineno-1-5">5</a></span>
+<span class="normal"><a href="#__codelineno-1-6">6</a></span>
+<span class="normal"><a href="#__codelineno-1-7">7</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1"></a>            <span class="p">&lt;</span><span class="nt">c:forEach</span> <span class="na">var</span><span class="o">=</span><span class="s">&quot;article&quot;</span> <span class="na">items</span><span class="o">=</span><span class="s">&quot;${listarticles}&quot;</span><span class="p">&gt;</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2"></a>                <span class="p">&lt;</span><span class="nt">tr</span><span class="p">&gt;</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3"></a>                    <span class="p">&lt;</span><span class="nt">td</span><span class="p">&gt;&lt;</span><span class="nt">c:out</span> <span class="na">value</span><span class="o">=</span><span class="s">&quot;${article.nom}&quot;</span><span class="p">/&gt;&lt;/</span><span class="nt">td</span><span class="p">&gt;</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4"></a>                    <span class="p">&lt;</span><span class="nt">td</span><span class="p">&gt;&lt;</span><span class="nt">c:out</span> <span class="na">value</span><span class="o">=</span><span class="s">&quot;${article.prix}&quot;</span><span class="p">/&gt;&lt;/</span><span class="nt">td</span><span class="p">&gt;</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5"></a>                    <span class="p">&lt;</span><span class="nt">td</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;&lt;c:url value=&quot;</span><span class="err">?</span><span class="na">action</span><span class="o">=</span><span class="s">infos&amp;id=${article.id}&quot;/</span><span class="p">&gt;</span>&quot;&gt;Infos<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">td</span><span class="p">&gt;</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6"></a>                <span class="p">&lt;/</span><span class="nt">tr</span><span class="p">&gt;</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7"></a>     <span class="p">&lt;/</span><span class="nt">c:forEach</span><span class="p">&gt;</span>
+</code></pre></div></td></tr></table></div>
+<p>که در آن [<bdi dir="ltr" class="odt-ltr-term">listarticles</bdi>] یک <bdi dir="ltr" class="odt-ltr-term">ArrayList</bdi> از اشیاء از نوع [<bdi dir="ltr" class="odt-ltr-term">Article</bdi>] است، که ما فرض می‌کنیم یک <bdi dir="ltr" class="odt-ltr-term">JavaBean</bdi> با فیلدهای [<bdi dir="ltr" class="odt-ltr-term">id, nom, prix, stockActuel, stockMinimum</bdi>] باشد، و هر یک از این فیلدها متدهای <strong>get</strong> و <strong>set</strong> مخصوص به خود را دارند. شیء [<bdi dir="ltr" class="odt-ltr-term">listarticles</bdi>] توسط کنترلر در درخواست قرار داده شد. صفحهٔ قبلی <bdi dir="ltr" class="odt-ltr-term">JSP</bdi> آن را از ویژگی <strong>«<bdi dir="ltr" class="odt-ltr-term">items</bdi>»</strong> تگ <strong><bdi dir="ltr" class="odt-ltr-term">forEach</bdi></strong> بازیابی خواهد کرد. بنابراین شیء فعلی <strong>«<bdi dir="ltr" class="odt-ltr-term">article</bdi>»</strong> (var=&quot;<bdi dir="ltr" class="odt-ltr-term">article</bdi>&quot;) به شیئی از نوع [<bdi dir="ltr" class="odt-ltr-term">Article</bdi>] اشاره می‌کند. بیایید تگ روی خط ۳ را بررسی کنیم:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>&lt;c:out value=&quot;${article.nom}&quot;/&gt;
+</code></pre></div>
+<p>${<bdi dir="ltr" class="odt-ltr-term">article.nom</bdi>} به چه معناست؟ در واقع بسته به ماهیت شیء <strong>مقاله</strong> معانی مختلفی دارد. برای بازیابی مقدار <bdi dir="ltr" class="odt-ltr-term">article.nom</bdi>، صفحه <bdi dir="ltr" class="odt-ltr-term">JSP</bdi> دو کار انجام می‌دهد:</p>
+<ol>
+  <li><b><bdi dir="ltr" class="odt-ltr-term">article.getNom</bdi>() </b>– توجه کنید که <b><bdi dir="ltr" class="odt-ltr-term">getNom</bdi> </b>برای بازیابی فیلد <b>«<bdi dir="ltr" class="odt-ltr-term">name</bdi>» </b>(استاندارد <bdi dir="ltr" class="odt-ltr-term">JavaBean</bdi>) است
+  </li>
+  <li><bdi dir="ltr" class="odt-ltr-term">article.get</bdi>(&quot;<bdi dir="ltr" class="odt-ltr-term">name</bdi>&quot;)
+  </li>
+</ol>
+
+<p>بنابراین، شیء [<bdi dir="ltr" class="odt-ltr-term">article</bdi>] می‌تواند یک بین با <strong>فیلد «<bdi dir="ltr" class="odt-ltr-term">name</bdi></strong>» یا یک دیکشنری با <strong>کلید «<bdi dir="ltr" class="odt-ltr-term">name</bdi>»</strong> باشد.</p>
+<p>هیچ محدودیتی در مورد سلسله‌مراتب شیء در حال پردازش وجود ندارد. بنابراین، تگ </p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>&lt;c:out value=&quot;${individu.enfants[1].nom}&quot;/&gt;
+</code></pre></div>
+<p>به شما امکان می‌دهد یک شیء [<bdi dir="ltr" class="odt-ltr-term">individu</bdi>] از نوع زیر را پردازش کنید:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>class Individu{
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>    private String nom;
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>    private String prénom;
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>    private Individu[] enfants;
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>     // متدهای استاندارد JavaBean
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>    public String getNom(){ return nom;}
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>    public String getPrénom(){ return prénom;}
+<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>    public Individu getEnfants(int i){ return enfants[i];}
+<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a>}
+</code></pre></div>
+<p>برای به‌دست آوردن مقدار <strong>${<bdi dir="ltr" class="odt-ltr-term">individu.enfants</bdi>[1].<bdi dir="ltr" class="odt-ltr-term">name</bdi>}</strong>، صفحه <bdi dir="ltr" class="odt-ltr-term">JSP</bdi> روش‌های مختلفی را امتحان می‌کند، از جمله این روش که موفق خواهد بود:</p>
+<p><strong><bdi dir="ltr" class="odt-ltr-term">individu.getEnfants</bdi>(1).<bdi dir="ltr" class="odt-ltr-term">getNom</bdi>()</strong>، که در آن <strong>«<bdi dir="ltr" class="odt-ltr-term">individu</bdi>»</strong> به یک شیء از نوع <strong>«<bdi dir="ltr" class="odt-ltr-term">Individu</bdi>»</strong> اشاره دارد.</p>
+<h3 id="802-jstl">8.0.2. <span style="color: #4f81bd">نصب و بررسی کتابخانه <bdi dir="ltr" class="odt-ltr-term">JSTL</bdi></span></h3>
+<p>توضیحات ارائه‌شده در بالا برای کاربرد مورد نظر ما کافی خواهد بود، اما کتابخانه تگ <bdi dir="ltr" class="odt-ltr-term">JSTL</bdi> علاوه بر موارد ارائه شده، تگ‌های دیگری نیز ارائه می‌دهد. برای بررسی آن‌ها، می‌توانید یک آموزش موجود در بسته کتابخانه را اجرا کنید.</p>
+<p>ما از پیاده‌سازی <bdi dir="ltr" class="odt-ltr-term">JSTL</bdi> پروژه [<bdi dir="ltr" class="odt-ltr-term">Jakarta Taglibs</bdi>] استفاده خواهیم کرد که در آدرس <bdi dir="ltr" class="odt-ltr-term">URL</bdi> [<bdi dir="ltr" class="odt-ltr-term">http://jakarta.apache.org/taglibs/</bdi>] (مه ۲۰۰۶) در دسترس است:</p>
+<table dir="rtl" class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><img src="images/1000000000000186000001C4E7F0C560.png" width="273" height="316" style="display:inline-block; margin:4px;width:7.22cm;height:8.37cm;" class="odt-zoomable" data-zoom-src="images/1000000000000186000001C4E7F0C560.png" /></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><img src="images/100000000000023D00000165B503AE20.png" width="340" height="212" style="display:inline-block; margin:4px;width:8.999cm;height:5.606cm;" class="odt-zoomable" data-zoom-src="images/100000000000023D00000165B503AE20.png" /></td></tr></table>
+
+<table dir="rtl" class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><img src="images/1000000000000239000000CBD3AD20D0.png" width="313" height="111" style="display:inline-block; margin:4px;width:8.28cm;height:2.949cm;" class="odt-zoomable" data-zoom-src="images/1000000000000239000000CBD3AD20D0.png" /></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><img src="images/100000000000018B000000B72CDDEBBD.png" width="276" height="128" style="display:inline-block; margin:4px;width:7.31cm;height:3.39cm;" class="odt-zoomable" data-zoom-src="images/100000000000018B000000B72CDDEBBD.png" /></td></tr></table>
+
+<table dir="rtl" class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><img src="images/10000000000001660000009A06C1020D.png" width="251" height="108" style="display:inline-block; margin:4px;width:6.63cm;height:2.85cm;" class="odt-zoomable" data-zoom-src="images/10000000000001660000009A06C1020D.png" /></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><img src="images/100000000000018F000000A52D565636.png" width="279" height="116" style="display:inline-block; margin:4px;width:7.391cm;height:3.06cm;" class="odt-zoomable" data-zoom-src="images/100000000000018F000000A52D565636.png" /></td></tr></table>
+
+<p>فایل زیپ دانلود شده حاوی چیزی شبیه به موارد زیر است:</p>
+<p><img src="images/10000000000000C0000000CC673C6073.png" width="135" height="143" style="width:3.56cm;height:3.78cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000C0000000CC673C6073.png" /></p>
+<p>دو فایل با پسوند .war آرشیوهای برنامه‌های وب هستند:</p>
+<ul>
+  <li><bdi dir="ltr" class="odt-ltr-term">standard-doc:</bdi> مستندات مربوط به تگ‌ها <bdi dir="ltr" class="odt-ltr-term">JSTL</bdi>
+  </li>
+  <li><bdi dir="ltr" class="odt-ltr-term">standard-examples:</bdi> مثال‌هایی از نحوه استفاده از تگ‌ها
+  </li>
+</ul>
+
+<p><span id="jstl-deploiement-doc" name="jstl-deploiement-doc" class="odt-bookmark-anchor"></span>ما این اپلیکیشن اخیر را در <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> مستقر خواهیم کرد. <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> را با استفاده از گزینه مناسب از منوی [<bdi dir="ltr" class="odt-ltr-term">Démarrer</bdi>] راه‌اندازی می‌کنیم، سپس <bdi dir="ltr" class="odt-ltr-term">URL</bdi> [<bdi dir="ltr" class="odt-ltr-term">http://localhost:8080</bdi>] را وارد کرده و لینک [<bdi dir="ltr" class="odt-ltr-term">Tomcat Manager</bdi>] را دنبال می‌کنیم:</p>
+<p><img src="images/10000000000001530000012EC9798919.png" width="237" height="211" style="width:6.279cm;height:5.59cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001530000012EC9798919.png" /></p>
+<p>سپس صفحهٔ احراز هویت نمایش داده می‌شود. ما با نام کاربری <bdi dir="ltr" class="odt-ltr-term">manager / manager</bdi> <strong>یا</strong> <bdi dir="ltr" class="odt-ltr-term">admin / admin</bdi>، همان‌طور که در بخش<a href="bzrhy-mwrd-stfdh-dr-yn-snd.html#tomcat-manager"><u><span style="color: #0563c1"> 2.3.3</span></u></a> نشان داده شده است، وارد می‌شویم.</p>
+<p><img src="images/10000000000001F8000000D67A462871.png" width="353" height="150" style="width:9.329cm;height:3.96cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F8000000D67A462871.png" /></p>
+<p>صفحه‌ای به ما نمایش داده می‌شود که فهرست برنامه‌های کاربردی مستقر شده در <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> را نشان می‌دهد:</p>
+<p><img src="images/100000000000039F0000016C59E0553F.png" width="649" height="255" style="width:17.17cm;height:6.74cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000039F0000016C59E0553F.png" /></p>
+<p>ما می‌توانیم با استفاده از فرم‌های موجود در پایین صفحه، یک برنامه کاربردی جدید اضافه کنیم:</p>
+<p><img src="images/100000000000024D0000007303A3AD27.png" width="412" height="81" style="width:10.91cm;height:2.131cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000024D0000007303A3AD27.png" /></p>
+<p>از دکمه [<bdi dir="ltr" class="odt-ltr-term">Parcourir</bdi>] برای انتخاب یک فایل .war جهت استقرار استفاده می‌کنیم.</p>
+<p><img src="images/100000000000024F0000006B8D265A8B.png" width="413" height="75" style="width:10.94cm;height:1.981cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000024F0000006B8D265A8B.png" /></p>
+<p>اسکرین‌شات این مورد را نشان نمی‌دهد، اما ما فایل [<bdi dir="ltr" class="odt-ltr-term">standard-examples.war</bdi>] را از توزیع دانلود شده <bdi dir="ltr" class="odt-ltr-term">JSTL</bdi> انتخاب کرده‌ایم. دکمه [<bdi dir="ltr" class="odt-ltr-term">Deploy</bdi>] این برنامه را ذخیره کرده و در <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> مستقر می‌کند.</p>
+<p><img src="images/10000000000002D200000072144A90DD.png" width="505" height="80" style="width:13.37cm;height:2.11cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002D200000072144A90DD.png" /></p>
+<p>برنامه [/<bdi dir="ltr" class="odt-ltr-term">standard-examples</bdi>] با موفقیت مستقر شده است. ما آن را اجرا می‌کنیم:</p>
+<p><img src="images/10000000000001D30000019D2D8DA0CD.png" width="327" height="289" style="width:8.65cm;height:7.65cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001D30000019D2D8DA0CD.png" /></p>
+<p>از خوانندگان دعوت می‌شود تا هنگام جستجوی نمونه‌هایی از نحوه استفاده از تگ‌های <bdi dir="ltr" class="odt-ltr-term">JSTL</bdi>، پیوندهای مختلفی را که در این صفحه ارائه شده است دنبال کنند.</p>
+<p>اپلیکیشن [<bdi dir="ltr" class="odt-ltr-term">standard-doc</bdi>] را می‌توان به همان روش از فایل [<bdi dir="ltr" class="odt-ltr-term">standard-doc.war</bdi>] مستقر کرد. این برنامه دسترسی به اطلاعات نسبتاً فنی در مورد کتابخانه <bdi dir="ltr" class="odt-ltr-term">JSTL</bdi> را فراهم می‌کند. این برنامه برای مبتدیان جذابیت کمتری دارد.</p>
+<h3 id="803-jstl">8.0.3. <span style="color: #4f81bd">استفاده از <bdi dir="ltr" class="odt-ltr-term">JSTL</bdi> در یک برنامه وب</span></h3>
+<p>در مثال‌های ارائه‌شده همراه با کتابخانه <bdi dir="ltr" class="odt-ltr-term">JSTL 1.2</bdi>، صفحات <bdi dir="ltr" class="odt-ltr-term">JSP</bdi> با تگ زیر شروع می‌شوند:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>&lt;%@ taglib prefix=&quot;c&quot; uri=&quot;http://java.sun.com/jsp/jstl/core&quot; %&gt;
+</code></pre></div>
+<p>ما قبلاً در بخش<a href="#balise-taglib"><u><span style="color: #0563c1"> 8.1.1</span></u></a> با این تگ مواجه شده‌ایم و توضیح مختصری ارائه داده‌ایم:</p>
+<ul>
+  <li>[uri]: <bdi dir="ltr" class="odt-ltr-term">URI</bdi> (شناسه‌ی یکنواخت منبع)، که شامل تعاریف تگ‌های استفاده‌شده در صفحه است. این <bdi dir="ltr" class="odt-ltr-term">URI</bdi> توسط سرور وب زمانی استفاده می‌شود که صفحه <bdi dir="ltr" class="odt-ltr-term">JSP</bdi> به کد جاوا برای تبدیل شدن به یک سرولت ترجمه شود. همچنین توسط ابزارهای توسعه صفحات وب برای بررسی سینتکس تگ‌های استفاده شده در صفحه یا برای ارائه پیشنهادات تکمیل خودکار استفاده می‌شود. وقتی کاربر شروع به تایپ یک تگ می‌کند، ابزاری که با کتابخانه آشناست می‌تواند ویژگی‌های ممکن آن تگ را پیشنهاد دهد.
+  </li>
+  <li>[<bdi dir="ltr" class="odt-ltr-term">prefix</bdi>]: پیشوندی که این تگ‌ها را در داخل صفحه شناسایی می‌کند
+  </li>
+</ul>
+
+<p><bdi dir="ltr" class="odt-ltr-term">URI</bdi> [<bdi dir="ltr" class="odt-ltr-term">http://java.sun.com/jsp/jstl/core</bdi>] در صورتی که به اینترنت عمومی متصل نباشید، قابل استفاده نیست. در این صورت می‌توانید فایل تعریف تگ را به‌صورت محلی ذخیره کنید. چندین فایل از این دست در توزیع <bdi dir="ltr" class="odt-ltr-term">JSTL</bdi> نسخه ۱.۲ در پوشه [tld] (تعریف زبان برچسب) ارائه شده‌اند:</p>
+<p><img src="images/10000000000000C90000012E11247D3A.png" width="141" height="211" style="width:3.72cm;height:5.59cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000C90000012E11247D3A.png" /></p>
+<p><bdi dir="ltr" class="odt-ltr-term">JSTL</bdi> در واقع مجموعه‌ای از کتابخانه‌های تگ است. ما تنها از کتابخانه [<bdi dir="ltr" class="odt-ltr-term">c.tld</bdi>] که با نام «کُر» شناخته می‌شود، استفاده خواهیم کرد. فایل [<bdi dir="ltr" class="odt-ltr-term">c.tld</bdi>] را که در بالا نشان داده شده است، در پوشه [<bdi dir="ltr" class="odt-ltr-term">WEB-INF</bdi>] برنامه‌های خود قرار می‌دهیم:</p>
+<p><img src="images/1000000000000076000000440B082809.png" width="82" height="48" style="width:2.18cm;height:1.259cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000076000000440B082809.png" /></p>
+<p>و تگ زیر را در صفحات خود، <bdi dir="ltr" class="odt-ltr-term">JSP</bdi>، برای اعلام استفاده از کتابخانه «اصلی» درج کنید:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>&lt;%@ taglib uri=&quot;/WEB-INF/c.tld&quot; prefix=&quot;c&quot; %&gt;
+</code></pre></div>
+<p>در حالی که استفاده از کتابخانه‌های تگ به ما امکان می‌دهد تا از قرار دادن کد جاوا در صفحات <bdi dir="ltr" class="odt-ltr-term">JSP</bdi> خودداری کنیم، این تگ‌ها البته هنگام ترجمه صفحه <bdi dir="ltr" class="odt-ltr-term">JSP</bdi> به یک سرولت جاوا، به کد جاوا تبدیل می‌شوند. آنها از کلاس‌هایی که در دو آرشیو [<bdi dir="ltr" class="odt-ltr-term">jstl.jar, standard.jar</bdi>] تعریف شده‌اند استفاده می‌کنند، که می‌توان آنها را در پوشه [lib] توزیع <bdi dir="ltr" class="odt-ltr-term">JSTL</bdi> یافت:</p>
+<p><img src="images/10000000000000760000005B7B91247B.png" width="83" height="63" style="width:2.191cm;height:1.679cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000760000005B7B91247B.png" /></p>
+<p>این دو آرشیو در پوشه [<bdi dir="ltr" class="odt-ltr-term">WEB-INF/lib</bdi>] برنامه‌های ما قرار دارند:</p>
+<p><img src="images/100000000000009D000000613B95D366.png" width="110" height="68" style="width:2.91cm;height:1.799cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000009D000000613B95D366.png" /></p>
+<p>اکنون ما پایه‌های لازم را برای پرداختن به نسخه بعدی برنامه مثال خود فراهم کرده‌ایم.</p>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        این آموزش دوره، نوشته شده توسط <strong>سرگئه تاه</strong>، تحت شرایط مجوز Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported</em> در دسترس عموم قرار گرفته است.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>

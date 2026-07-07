@@ -1,0 +1,1661 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="اصول توسعه وب MVC در جاوا از طریق مثال‌ها">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/fa-java-web-mvc-mai-2006/bzrhy-mwrd-stfdh-dr-yn-snd.html">
+      
+      
+        <link rel="prev" href="mqdmh.html">
+      
+      
+        <link rel="next" href="mbny-twsh-wb-b-jw.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>2. ابزارهای مورد استفاده در این سند - اصول توسعه وب MVC در جاوا از طریق مثال‌ها</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "اصول توسعه وب MVC در جاوا از طریق مثال‌ها";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#2" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="اصول توسعه وب MVC در جاوا از طریق مثال‌ها" class="md-header__button md-logo" aria-label="اصول توسعه وب MVC در جاوا از طریق مثال‌ها" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            اصول توسعه وب MVC در جاوا از طریق مثال‌ها
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              2. ابزارهای مورد استفاده در این سند
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="تغییر به حالت تاریک"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="تغییر به حالت تاریک" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="به حالت روشن بروید"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="به حالت روشن بروید" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/fa-java-web-mvc-mai-2006" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="اصول توسعه وب MVC در جاوا از طریق مثال‌ها" class="md-nav__button md-logo" aria-label="اصول توسعه وب MVC در جاوا از طریق مثال‌ها" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    اصول توسعه وب MVC در جاوا از طریق مثال‌ها
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/fa-java-web-mvc-mai-2006" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    خوش آمدید
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="mqdmh.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. مقدمه
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. ابزارهای مورد استفاده در این سند
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="bzrhy-mwrd-stfdh-dr-yn-snd.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. ابزارهای مورد استفاده در این سند
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#21-j-ava-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1. J ava 1.5
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#22-tomcat-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2. کانتینر سرولت Tomcat 5
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#23-tomcat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3. استقرار یک برنامه وب روی سرور Tomcat
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2.3. استقرار یک برنامه وب روی سرور Tomcat">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#231" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.1. استقرار
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#232" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.2. مدیریت تام‌کت
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#233" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.3. مدیریت برنامه‌های وب مستقر شده
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#234" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.4. برنامه وب با یک صفحه اصلی
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#24" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4. نصب اکلیپس
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#25-tomcat-eclipse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5. یکپارچه‌سازی Tomcat و Eclipse
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="mbny-twsh-wb-b-jw.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. مبانی توسعه وب با جاوا
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="twsh-mvc-mdl-nm-khntrlkhnndh.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. توسعه MVC (مدل–نما–کنترل‌کننده)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-1.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. برنامه وب MVC [personne] – نسخه ۱
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. برنامه وب MVC [personne] – نسخه ۲
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-3.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. برنامه وب MVC [personne] – نسخه ۳
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="khtbkhnh-tg-jstl.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. کتابخانه تگ JSTL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-4.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. برنامه وب MVC [personne] – نسخه ۴
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-5.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. برنامه وب MVC [personne] – نسخه ۵
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-6.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. برنامهٔ وب MVC [personne] – نسخهٔ ۶
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-7.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12. برنامه وب MVC [personne] – نسخه ۷
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-personne---nskhh-8.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13. برنامه وب MVC [personne] – نسخه ۸
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-dr-mmry-shlyh---mthl-1.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. برنامهٔ وب MVC در معماری سه‌لایه – مثال ۱
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="spryng-ioc.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15. اسپرینگ IoC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-dr-mmry-shlyh---mthl-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    16. برنامه وب MVC در معماری سه‌لایه – مثال ۲
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-dr-mmry-shlyh---mthl-3---smnh-mdyryt-pygh-ddh-fyrbrd.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    17. برنامه وب MVC در معماری سه‌لایه – مثال ۳ – سامانه مدیریت پایگاه داده فایربرد
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="plykhyshn-wb-mvc-dr-mmry-shlyh---mthl-4-pstgrs.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    18. اپلیکیشن وب MVC در معماری سه‌لایه – مثال ۴، پست‌گرس
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="brnmh-wb-mvc-dr-mmry-shlyh---mthl-5-mysql.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19. برنامه وب MVC در معماری سه‌لایه – مثال ۵، MySQL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="plykhyshn-wb-mvc-dr-mmry-shlyh---mthl-6-sql-srwr-khsprs.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    20. اپلیکیشن وب MVC در معماری سه‌لایه – مثال ۶، SQL سرور اکسپرس
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ntyjhgyry.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    21. نتیجه‌گیری
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="khd-mqlh.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    22. کد مقاله
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="2">2. <span style="color: #365f91">ابزارهای مورد استفاده در این سند</span></h1>
+<p>در این سند، از ابزارهای زیر استفاده خواهیم کرد:</p>
+<ul>
+  <li>یک <bdi dir="ltr" class="odt-ltr-term">JDK</bdi> جاوا 1.5
+  </li>
+  <li>وب‌سرور <bdi dir="ltr" class="odt-ltr-term">TOMCAT</bdi> (<bdi dir="ltr" class="odt-ltr-term">http://tomcat.apache.org/</bdi>)،
+  </li>
+  <li>محیط توسعه <bdi dir="ltr" class="odt-ltr-term">ECLIPSE</bdi> (<bdi dir="ltr" class="odt-ltr-term">http://www.eclipse.org/</bdi>) با افزونه <bdi dir="ltr" class="odt-ltr-term">WTP</bdi> (بسته ابزارهای وب).
+  </li>
+  <li>یک مرورگر وب (<bdi dir="ltr" class="odt-ltr-term">IE, NETSCAPE, MOZILLA Firefox, OPERA</bdi>, ...).
+  </li>
+</ul>
+
+<p>این‌ها ابزارهای رایگان هستند. به طور کلی، ابزارهای متن‌باز زیادی وجود دارند که می‌توان در توسعه وب از آن‌ها استفاده کرد:</p>
+<table dir="rtl" class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;" rowspan="2"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>IDE JAVA
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Jbuilder Foundation
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0"><bdi dir="ltr" class="odt-ltr-term">http://www.borland.com/jbuilder/foundation/index.html</bdi></div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>Eclipse
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0"><bdi dir="ltr" class="odt-ltr-term">http://www.eclipse.org/</bdi></div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;" rowspan="2"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>Bibliothèques JAVA
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>Struts
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0"><bdi dir="ltr" class="odt-ltr-term">http://struts.apache.org/</bdi></div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>Spring
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0"><bdi dir="ltr" class="odt-ltr-term">http://www.springframework.org</bdi></div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;" rowspan="6"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>SGBD
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>MySQL
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0"><bdi dir="ltr" class="odt-ltr-term">http://www.mysql.com/</bdi></div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>Postgres
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0"><bdi dir="ltr" class="odt-ltr-term">http://www.postgresql.org/</bdi></div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>Firebird
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0"><bdi dir="ltr" class="odt-ltr-term">http://firebird.sourceforge.net/</bdi></div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>Hypersonic
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0"><bdi dir="ltr" class="odt-ltr-term">http://hsqldb.sourceforge.net/</bdi></div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>SQL Server Express 2005
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0"><bdi dir="ltr" class="odt-ltr-term">http://msdn.microsoft.com/vstudio/express/sql/</bdi></div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>Oracle Express
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0"><bdi dir="ltr" class="odt-ltr-term">http://www.oracle.com/database/index.html</bdi></div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;" rowspan="3"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="nx">Conteneurs</span><span class="w"> </span><span class="nx">de</span><span class="w"> </span><span class="nx">servlets</span>
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>Tomcat
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0"><bdi dir="ltr" class="odt-ltr-term">http://tomcat.apache.org/</bdi></div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>Resin
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0"><bdi dir="ltr" class="odt-ltr-term">http://www.caucho.com/</bdi></div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>Jetty
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0"><bdi dir="ltr" class="odt-ltr-term">http://jetty.mortbay.org/jetty/</bdi></div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;" rowspan="2"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>Navigateurs
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>Netscape
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0"><bdi dir="ltr" class="odt-ltr-term">http://www.netscape.com/</bdi></div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>Mozilla
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0"><bdi dir="ltr" class="odt-ltr-term">http://www.mozilla.org</bdi></div></td></tr></table>
+
+<p><span id="jdk15" name="jdk15" class="odt-bookmark-anchor"></span></p>
+<h2 id="21-j-ava-15">2.1. <span style="color: #4f81bd"><strong><bdi dir="ltr" class="odt-ltr-term">J</bdi></strong> <strong><bdi dir="ltr" class="odt-ltr-term">ava 1.5</bdi></strong></span></h2>
+<p>کانتینر سرولت <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> 5.x به یک ماشین مجازی جاوا نسخهٔ 1.5 نیاز دارد. بنابراین ابتدا باید این نسخه از جاوا را نصب کنید که در وب‌سایت <bdi dir="ltr" class="odt-ltr-term">Sun</bdi> به آدرس [<bdi dir="ltr" class="odt-ltr-term">http://www.sun.com</bdi>] -&gt; [<bdi dir="ltr" class="odt-ltr-term">http://java.sun.com/j2se/1.5.0/download.jsp</bdi>] (مه ۲۰۰۶) موجود است:</p>
+<p><strong>مرحله ۱</strong>:</p>
+<p><img src="images/100000000000039400000129B8336477.png" width="639" height="207" style="width:16.91cm;height:5.48cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000039400000129B8336477.png" /></p>
+<p><u><span style="color: #0563c1"><bdi dir="ltr" class="odt-ltr-term">étape</bdi> 2</span></u> :</p>
+<p><img src="images/10000000000001760000005D61078DC6.png" width="262" height="65" style="width:6.93cm;height:1.72cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001760000005D61078DC6.png" /></p>
+<p><strong>مرحله ۳</strong>:</p>
+<p>نصب <bdi dir="ltr" class="odt-ltr-term">JDK</bdi> نسخهٔ 1.5 را از فایل دانلود شده اجرا کنید.</p>
+<p><span id="installtomcat55" name="installtomcat55" class="odt-bookmark-anchor"></span></p>
+<h2 id="22-tomcat-5">2.2. <span style="color: #4f81bd">کانتینر سرولت <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> 5</span></h2>
+<p>برای اجرای سرولت‌ها به یک کان<bdi dir="ltr" class="odt-ltr-term">tejner</bdi> سرولت نیاز داریم. در اینجا یکی از این کان<bdi dir="ltr" class="odt-ltr-term">tejner</bdi>ها، <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> 5.x، را معرفی می‌کنیم که در <strong><bdi dir="ltr" class="odt-ltr-term">http://tomcat.apache.org/</bdi></strong> در دسترس است. ما رویهٔ نصب آن (مهٔ ۲۰۰۶) را تشریح می‌کنیم. اگر نسخهٔ قبلی <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> قبلاً نصب شده باشد، بهتر است ابتدا آن را حذف کنید.</p>
+<p><img src="images/1000000000000170000001EE4FA2B0B3.png" width="256" height="344" style="width:6.78cm;height:9.089cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000170000001EE4FA2B0B3.png" /></p>
+<p>برای دانلود محصول، لینک [<bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> 5.x] بالا را دنبال کنید:</p>
+<p><img src="images/1000000000000190000000EFB673D510.png" width="280" height="167" style="width:7.41cm;height:4.431cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000190000000EFB673D510.png" /></p>
+<p>می‌توانید فایل .exe را برای پلتفرم ویندوز دانلود کنید. پس از دانلود، نصب <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> را آغاز کنید:</p>
+<p>فایل [<bdi dir="ltr" class="odt-ltr-term">next</bdi>] را اجرا کنید -&gt;</p>
+<p><img src="images/10000000000001F400000189BC5401F7.png" width="350" height="275" style="width:9.26cm;height:7.28cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F400000189BC5401F7.png" /></p>
+<p>شرایط مجوز را بپذیرید -&gt;</p>
+<p><img src="images/10000000000001F5000001886142672D.png" width="351" height="274" style="width:9.28cm;height:7.26cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F5000001886142672D.png" /></p>
+<p>[<bdi dir="ltr" class="odt-ltr-term">next</bdi>] را وارد کنید -&gt;</p>
+<p><img src="images/10000000000001F20000018718E17B25.png" width="348" height="274" style="width:9.22cm;height:7.241cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F20000018718E17B25.png" /></p>
+<p>پوشه نصب پیشنهادی را بپذیرید یا آن را با استفاده از [<bdi dir="ltr" class="odt-ltr-term">Browse</bdi>] -&gt; تغییر دهید</p>
+<p><img src="images/10000000000001F4000001877F7F615A.png" width="350" height="274" style="width:9.26cm;height:7.241cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F4000001877F7F615A.png" /></p>
+<p>نام کاربری و رمز عبور مدیر سرور <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> را تنظیم کنید. در اینجا ما [<bdi dir="ltr" class="odt-ltr-term">admin / admin</bdi>] -&gt; را تنظیم کرده‌ایم.</p>
+<p><img src="images/10000000000002BB00000221E12A58D0.png" width="350" height="273" style="width:9.248cm;height:7.211cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002BB00000221E12A58D0.png" /></p>
+<p><bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> 5.x به <bdi dir="ltr" class="odt-ltr-term">JRE</bdi> نسخه ۱.۵ نیاز دارد. این نرم‌افزار معمولاً باید نسخه نصب‌شده روی سیستم شما را پیدا کند. در بالا، مسیر مشخص‌شده مربوط به <bdi dir="ltr" class="odt-ltr-term">JRE</bdi> نسخه ۱.۵ است که در بخش <a href="#jdk15"><u><span style="color: #0563c1">۲.۱</span></u></a> دانلود شده است. اگر <bdi dir="ltr" class="odt-ltr-term">JRE</bdi> یافت نشد، با استفاده از دکمه [1] مسیر ریشه آن را مشخص کنید. پس از انجام این کار، از دکمه [<bdi dir="ltr" class="odt-ltr-term">Install</bdi>] برای نصب <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> 5.x استفاده کنید -&gt;</p>
+<p><img src="images/10000000000001F5000001883CA14231.png" width="351" height="274" style="width:9.28cm;height:7.26cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F5000001883CA14231.png" /></p>
+<p>دکمه [<bdi dir="ltr" class="odt-ltr-term">Finish</bdi>] نصب را تکمیل می‌کند. وجود <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> با آیکونی در سمت راست نوار وظایف ویندوز نشان داده می‌شود:</p>
+<p><img src="images/100000000000007E0000004A2A00B5AB.png" width="101" height="59" style="width:2.671cm;height:1.57cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000007E0000004A2A00B5AB.png" /></p>
+<p>کلیک راست روی این آیکون دسترسی به دستورات شروع و توقف سرور را فراهم می‌کند:</p>
+<p><img src="images/10000000000000A70000008A2D875879.png" width="133" height="110" style="width:3.53cm;height:2.919cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000A70000008A2D875879.png" /></p>
+<p>ما از گزینه [<bdi dir="ltr" class="odt-ltr-term">Stop service</bdi>] برای متوقف کردن وب سرور در حال حاضر استفاده می‌کنیم:</p>
+<p><img src="images/100000000000004D0000004231AD0E16.png" width="62" height="53" style="width:1.63cm;height:1.401cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000004D0000004231AD0E16.png" /></p>
+<p>تغییر وضعیت آیکون را توجه کنید. این آیکون را می‌توان از نوار وظیفه حذف کرد:</p>
+<p><img src="images/10000000000000920000008D81F67C2A.png" width="117" height="113" style="width:3.09cm;height:2.979cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000920000008D81F67C2A.png" /></p>
+<p><bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> در پوشه‌ای که توسط کاربر انتخاب شده است نصب شده است، که از این پس آن را <strong>&lt;<bdi dir="ltr" class="odt-ltr-term">tomcat</bdi>&gt;</strong> می‌نامیم. ساختار دایرکتوری نسخه دانلود شده <bdi dir="ltr" class="odt-ltr-term">Tomcat 5.5.17</bdi> به شرح زیر است:</p>
+<p><img src="images/1000000000000089000000AD7264C4B6.png" width="96" height="121" style="width:2.54cm;height:3.191cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000089000000AD7264C4B6.png" /></p>
+<p>نصب <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> تعدادی میانبر به منوی [<bdi dir="ltr" class="odt-ltr-term">Démarrer</bdi>] اضافه کرده است. ما از لینک [<bdi dir="ltr" class="odt-ltr-term">Monitor</bdi>] زیر برای راه‌اندازی ابزار شروع/توقف <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> استفاده می‌کنیم:</p>
+<p><img src="images/100000000000021A000000AF3356D78B.png" width="376" height="122" style="width:9.961cm;height:3.24cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000021A000000AF3356D78B.png" /></p>
+<p>سپس آیکون نمایش‌داده‌شده در بالا را مشاهده می‌کنیم:</p>
+<p><img src="images/100000000000004D0000004231AD0E16.png" width="62" height="53" style="width:1.63cm;height:1.401cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000004D0000004231AD0E16.png" /></p>
+<p>با دوبار کلیک روی این آیکون می‌توان مانیتور <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> را راه‌اندازی کرد:</p>
+<p><img src="images/100000000000019A00000190D41B038E.png" width="287" height="280" style="width:7.59cm;height:7.41cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000019A00000190D41B038E.png" /></p>
+<p>دکمه‌های «<bdi dir="ltr" class="odt-ltr-term">Restart</bdi>» به ما امکان راه‌اندازی، توقف و راه‌اندازی مجدد سرور را می‌دهند. ما سرور را با استفاده از [<bdi dir="ltr" class="odt-ltr-term">Start - Stop - Pause</bdi>] راه‌اندازی می‌کنیم، سپس با استفاده از یک مرورگر وب به آدرس <bdi dir="ltr" class="odt-ltr-term">http://localhost:8080</bdi> می‌رویم. باید صفحه‌ای مشابه شکل زیر ببینیم:</p>
+<p><img src="images/10000000000003BD00000154E227E6C7.png" width="577" height="204" style="width:15.27cm;height:5.399cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003BD00000154E227E6C7.png" /></p>
+<p>می‌توانید برای اطمینان از نصب صحیح <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi>، پیوندهای زیر را دنبال کنید:</p>
+<p><img src="images/10000000000000E100000084D63B5B07.png" width="158" height="92" style="width:4.17cm;height:2.439cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000E100000084D63B5B07.png" /></p>
+<p>تمام لینک‌های موجود در صفحه [<bdi dir="ltr" class="odt-ltr-term">http://localhost:8080</bdi>] حائز اهمیت هستند و خواننده تشویق می‌شود آن‌ها را بررسی کند. ما فرصت خواهیم داشت تا دوباره به لینک‌های مورد استفاده برای مدیریت برنامه‌های وب مستقرشده روی سرور مراجعه کنیم:</p>
+<p><img src="images/10000000000000E7000000889D7AD7E4.png" width="162" height="95" style="width:4.279cm;height:2.521cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000E7000000889D7AD7E4.png" /></p>
+<h2 id="23-tomcat">2.3. <span style="color: #4f81bd">استقرار یک برنامه وب روی سرور <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi></span></h2>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<p>مطالعهٔ بیشتر [<bdi dir="ltr" class="odt-ltr-term">ref1</bdi>]: فصل ۱، فصل ۲: ۲.۳.۱، ۲.۳.۲، ۲.۳.۳</p>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+<h3 id="231">2.3.1. <span style="color: #4f81bd">استقرار</span></h3>
+<p>یک برنامهٔ وب باید از قوانین خاصی پیروی کند تا در یک کانتینر سرولت مستقر شود. فرض کنید &lt;<bdi dir="ltr" class="odt-ltr-term">webapp</bdi>&gt; دایرکتوری یک برنامهٔ وب باشد. یک برنامهٔ وب شامل موارد زیر است:</p>
+<table dir="rtl" class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>classes
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">در پوشه &lt;<bdi dir="ltr" class="odt-ltr-term">webapp</bdi>&gt;\<bdi dir="ltr" class="odt-ltr-term">WEB-INF</bdi>\<bdi dir="ltr" class="odt-ltr-term">classes</bdi></div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>archives java
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">در پوشه &lt;<bdi dir="ltr" class="odt-ltr-term">webapp</bdi>&gt;\<bdi dir="ltr" class="odt-ltr-term">WEB-INF</bdi>\lib</div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>vues, ressources (.jsp, .html, ...)
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">در پوشه &lt;<bdi dir="ltr" class="odt-ltr-term">webapp</bdi>&gt; یا زیرپوشه‌های آن</div></td></tr></table>
+
+<p>برنامهٔ وب توسط فایلی به نام <bdi dir="ltr" class="odt-ltr-term">XML</bdi> پیکربندی می‌شود: <strong>&lt;<bdi dir="ltr" class="odt-ltr-term">webapp</bdi>&gt;\<bdi dir="ltr" class="odt-ltr-term">WEB-INF</bdi>\<bdi dir="ltr" class="odt-ltr-term">web.xml</bdi></strong>.</p>
+<p>بیایید وب‌اپلیکیشن را با ساختار دایرکتوری زیر بسازیم:</p>
+<p><img src="images/100000000000007D00000058C9BC9C24.png" width="87" height="62" style="width:2.311cm;height:1.63cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000007D00000058C9BC9C24.png" /></p>
+<p>ما ساختار دایرکتوری نشان داده شده در بالا را با استفاده از <bdi dir="ltr" class="odt-ltr-term">Windows File Explorer</bdi> ایجاد خواهیم کرد. دایرکتوری‌های [<bdi dir="ltr" class="odt-ltr-term">classes</bdi>] و [lib] در اینجا خالی هستند. دایرکتوری [<bdi dir="ltr" class="odt-ltr-term">vues</bdi>] حاوی یک فایل استاتیک به نام <bdi dir="ltr" class="odt-ltr-term">HTML</bdi> است:</p>
+<p><img src="images/100000000000015900000057EB61EDD0.png" width="242" height="61" style="width:6.391cm;height:1.61cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000015900000057EB61EDD0.png" /></p>
+<p>که محتویات آن به شرح زیر است:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a>    <span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-23-3" name="__codelineno-23-3" href="#__codelineno-23-3"></a>      <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Application exemple<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<a id="__codelineno-23-4" name="__codelineno-23-4" href="#__codelineno-23-4"></a>  <span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-23-5" name="__codelineno-23-5" href="#__codelineno-23-5"></a>  <span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-23-6" name="__codelineno-23-6" href="#__codelineno-23-6"></a>      Application exemple active ....
+<a id="__codelineno-23-7" name="__codelineno-23-7" href="#__codelineno-23-7"></a>  <span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-23-8" name="__codelineno-23-8" href="#__codelineno-23-8"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>اگر این فایل را در یک مرورگر بارگذاری کنید، صفحه زیر را مشاهده خواهید کرد:</p>
+<p><img src="images/10000000000002680000005FC7584CB0.png" width="431" height="67" style="width:11.411cm;height:1.76cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002680000005FC7584CB0.png" /></p>
+<p><bdi dir="ltr" class="odt-ltr-term">URL</bdi> که توسط مرورگر نمایش داده می‌شود، نشان می‌دهد که صفحه توسط یک سرور وب ارائه نشده، بلکه مستقیماً توسط مرورگر بارگذاری شده است. اکنون می‌خواهیم آن از طریق سرور وب <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> در دسترس باشد.</p>
+<p>بیایید به ساختار دایرکتوری &lt;<bdi dir="ltr" class="odt-ltr-term">tomcat</bdi>&gt; بازگردیم:</p>
+<p><img src="images/1000000000000089000000AD7264C4B6.png" width="96" height="121" style="width:2.54cm;height:3.191cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000089000000AD7264C4B6.png" /></p>
+<p>برنامه‌های وب که روی سرور <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> مستقر شده‌اند، با استفاده از فایل‌های <bdi dir="ltr" class="odt-ltr-term">XML</bdi> که در پوشه [&lt;<bdi dir="ltr" class="odt-ltr-term">tomcat</bdi>&gt;\<bdi dir="ltr" class="odt-ltr-term">conf</bdi>\<bdi dir="ltr" class="odt-ltr-term">Catalina</bdi>\<bdi dir="ltr" class="odt-ltr-term">localhost</bdi>] قرار دارند، پیکربندی می‌شوند:</p>
+<table dir="rtl" class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><img src="images/10000000000000C10000007A7B34EE12.png" width="135" height="85" style="display:inline-block; margin:4px;width:3.57cm;height:2.26cm;" class="odt-zoomable" data-zoom-src="images/10000000000000C10000007A7B34EE12.png" /></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><img src="images/10000000000000BD000000565A469739.png" width="132" height="60" style="display:inline-block; margin:4px;width:3.5cm;height:1.589cm;" class="odt-zoomable" data-zoom-src="images/10000000000000BD000000565A469739.png" /></td></tr></table>
+
+<p>این فایل‌های <bdi dir="ltr" class="odt-ltr-term">XML</bdi> را می‌توان به‌صورت دستی ایجاد کرد، زیرا ساختار آن‌ها ساده است. به‌جای استفاده از این روش، از ابزارهای وب ارائه‌شده توسط <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> استفاده خواهیم کرد.</p>
+<h3 id="232">2.3.2. <span style="color: #4f81bd">مدیریت تام‌کت</span></h3>
+<p>در صفحه اصلی خود <bdi dir="ltr" class="odt-ltr-term">http://localhost:8080</bdi>، سرور پیوندهایی برای مدیریت ارائه می‌دهد:</p>
+<p><img src="images/100000000000015000000128F26EF089.png" width="235" height="207" style="width:6.219cm;height:5.48cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000015000000128F26EF089.png" /></p>
+<p>لینک [<bdi dir="ltr" class="odt-ltr-term">Tomcat Administration</bdi>] به ما امکان می‌دهد منابعی را که <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> در اختیار برنامه‌های وب مستقرشده روی آن قرار می‌دهد، مانند استخر اتصال پایگاه داده، پیکربندی کنیم. بیایید این لینک را دنبال کنیم:</p>
+<p><img src="images/10000000000003010000005EDD6675E9.png" width="538" height="66" style="width:14.24cm;height:1.739cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003010000005EDD6675E9.png" /></p>
+<p>صفحه‌ای که ظاهر می‌شود به ما می‌گوید که مدیریت <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> 5.x نیازمند یک بستهٔ خاص به نام «<bdi dir="ltr" class="odt-ltr-term">admin</bdi>» است. بیایید به وب‌سایت <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> بازگردیم:</p>
+<p><img src="images/1000000000000218000000A6D8B6858C.png" width="375" height="116" style="width:9.931cm;height:3.069cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000218000000A6D8B6858C.png" /></p>
+<p>بیایید فایل زیپی با نام [<bdi dir="ltr" class="odt-ltr-term">Administration Web Application</bdi>] را دانلود کرده و سپس آن را از حالت فشرده خارج کنیم. محتویات آن به شرح زیر است:</p>
+<p><img src="images/10000000000000CE0000008984E6427E.png" width="144" height="96" style="width:3.821cm;height:2.54cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000CE0000008984E6427E.png" /></p>
+<p>پوشه [<bdi dir="ltr" class="odt-ltr-term">admin</bdi>] باید به [&lt;<bdi dir="ltr" class="odt-ltr-term">tomcat</bdi>&gt;\<bdi dir="ltr" class="odt-ltr-term">server</bdi>\<bdi dir="ltr" class="odt-ltr-term">webapps</bdi>] کپی شود، جایی که &lt;<bdi dir="ltr" class="odt-ltr-term">tomcat</bdi>&gt; پوشه‌ای است که <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> در آن نصب شده است 5.<bdi dir="ltr" class="odt-ltr-term">x:</bdi></p>
+<p><img src="images/10000000000000C700000113FC8A4A63.png" width="139" height="192" style="width:3.679cm;height:5.091cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000C700000113FC8A4A63.png" /></p>
+<p>پوشه [<bdi dir="ltr" class="odt-ltr-term">localhost</bdi>] حاوی فایلی به نام [<bdi dir="ltr" class="odt-ltr-term">admin.xml</bdi>] است که باید به [&lt;<bdi dir="ltr" class="odt-ltr-term">tomcat</bdi>&gt;\<bdi dir="ltr" class="odt-ltr-term">conf</bdi>\<bdi dir="ltr" class="odt-ltr-term">Catalina</bdi>\<bdi dir="ltr" class="odt-ltr-term">localhost</bdi>] کپی شود:</p>
+<p><img src="images/10000000000000AC000000678C531EE4.png" width="121" height="72" style="width:3.191cm;height:1.91cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000AC000000678C531EE4.png" /></p>
+<p>تامکت را متوقف کرده و در صورت اجرا بودن، مجدداً راه‌اندازی کنید. سپس با استفاده از یک مرورگر وب، صفحهٔ اصلی وب‌سرور را دوباره بارگذاری کنید:</p>
+<p><img src="images/100000000000014B000001244443D770.png" width="232" height="204" style="width:6.13cm;height:5.41cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000014B000001244443D770.png" /></p>
+<p>روی لینک [<bdi dir="ltr" class="odt-ltr-term">Tomcat Administration</bdi>] کلیک کنید. به صفحهٔ ورود هدایت خواهید شد:</p>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
+<p><strong>توجه</strong>: در واقع، برای دریافت صفحه زیر، ابتدا مجبور شدم آدرس <bdi dir="ltr" class="odt-ltr-term">URL</bdi> [<bdi dir="ltr" class="odt-ltr-term">http://localhost:8080/admin/index.jsp</bdi>] را به صورت دستی وارد کنم. تنها پس از آن بود که لینک [<bdi dir="ltr" class="odt-ltr-term">Tomcat Administration</bdi>] بالا کار کرد. مطمئن نیستم که آیا این یک خطای رویه‌ای از جانب من بوده است یا خیر.</p>
+<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
+<table dir="rtl" class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><img src="images/10000000000000FB000000A0157EB243.png" width="176" height="112" style="display:inline-block; margin:4px;width:4.65cm;height:2.96cm;" class="odt-zoomable" data-zoom-src="images/10000000000000FB000000A0157EB243.png" /></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><img src="images/10000000000000E4000000A9EB2253F3.png" width="159" height="118" style="display:inline-block; margin:4px;width:4.219cm;height:3.129cm;" class="odt-zoomable" data-zoom-src="images/10000000000000E4000000A9EB2253F3.png" /></td></tr></table>
+
+<p>در اینجا، باید جزئیاتی را که در حین نصب <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> ارائه کرده‌اید، مجدداً وارد کنید. در مورد ما، نام کاربری و رمز عبور را به صورت &#x27;<bdi dir="ltr" class="odt-ltr-term">admin</bdi>&#x27; و &#x27;<bdi dir="ltr" class="odt-ltr-term">admin</bdi>&#x27; وارد می‌کنیم. کلیک بر روی دکمه [<bdi dir="ltr" class="odt-ltr-term">Login</bdi>] ما را به صفحه زیر می‌برد:</p>
+<p><img src="images/10000000000000FC0000016F9FD0D308.png" width="177" height="257" style="width:4.671cm;height:6.8cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000FC0000016F9FD0D308.png" /></p>
+<p>این صفحه به مدیر تامکت اجازه می‌دهد تا تعریف کند</p>
+<ul>
+  <li>منابع داده،
+  </li>
+  <li>اطلاعات مورد نیاز برای ارسال ایمیل (<bdi dir="ltr" class="odt-ltr-term">Mail Sessions</bdi>)،
+  </li>
+  <li>داده‌های محیطی قابل دسترسی برای همه برنامه‌ها (ورودی‌های محیطی)،
+  </li>
+  <li>مدیریت کاربران و مدیران <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> (کاربران)،
+  </li>
+  <li>مدیریت گروه‌های کاربری (گروه‌ها)،
+  </li>
+  <li>برای تعریف نقش‌ها (= آنچه یک کاربر می‌تواند و نمی‌تواند انجام دهد)،
+  </li>
+  <li>برای تعریف ویژگی‌های برنامه‌های وب مستقر شده توسط سرور (سرویس <bdi dir="ltr" class="odt-ltr-term">Catalina</bdi>)
+  </li>
+</ul>
+
+<p>بیایید لینک [<bdi dir="ltr" class="odt-ltr-term">Roles</bdi>] بالا را دنبال کنیم:</p>
+<p><img src="images/10000000000002A5000000F068F62971.png" width="474" height="168" style="width:12.539cm;height:4.44cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002A5000000F068F62971.png" /></p>
+<p>یک نقش به شما امکان می‌دهد تعریف کنید که یک کاربر یا گروهی از کاربران چه کارهایی را می‌توانند و چه کارهایی را نمی‌توانند انجام دهند. مجوزهای خاصی با یک نقش مرتبط هستند. به هر کاربر یک یا چند نقش اختصاص داده می‌شود و مجوزهای مربوط به آن نقش‌ها را دارا خواهد بود. نقش [<bdi dir="ltr" class="odt-ltr-term">manager</bdi>] زیر حق مدیریت برنامه‌های وب مستقر در <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> (استقرار، راه‌اندازی، خاموش‌سازی، بارگذاری مجدد) را اعطا می‌کند. ما قصد داریم کاربری به نام [<bdi dir="ltr" class="odt-ltr-term">manager</bdi>] ایجاد کرده و نقش [<bdi dir="ltr" class="odt-ltr-term">manager</bdi>] را به او اختصاص دهیم تا بتواند برنامه‌های <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> را مدیریت کند. برای این کار، در صفحهٔ مدیریت، لینک [<bdi dir="ltr" class="odt-ltr-term">Users</bdi>] را دنبال می‌کنیم:</p>
+<p><img src="images/10000000000002A1000000FB4D9CAD58.png" width="471" height="176" style="width:12.46cm;height:4.65cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002A1000000FB4D9CAD58.png" /></p>
+<p>می‌توانیم ببینیم که تعدادی کاربر از قبل وجود دارند. ما از گزینه [<bdi dir="ltr" class="odt-ltr-term">Create New User</bdi>] برای ایجاد یک کاربر جدید استفاده می‌کنیم:</p>
+<p><img src="images/100000000000029200000188DE6BB90D.png" width="460" height="274" style="width:12.18cm;height:7.26cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000029200000188DE6BB90D.png" /></p>
+<p>ما به کاربر <strong>«<bdi dir="ltr" class="odt-ltr-term">manager</bdi>»</strong> رمز عبور <strong>«<bdi dir="ltr" class="odt-ltr-term">manager</bdi>»</strong> را می‌دهیم و نقش <strong>«<bdi dir="ltr" class="odt-ltr-term">manager</bdi>»</strong> را به او اختصاص می‌دهیم. برای تأیید این افزودن از دکمه [<bdi dir="ltr" class="odt-ltr-term">Save</bdi>] استفاده می‌کنیم. کاربر جدید در فهرست کاربران ظاهر می‌شود:</p>
+<p><img src="images/10000000000000EB000000FF634A5105.png" width="164" height="178" style="width:4.35cm;height:4.72cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000EB000000FF634A5105.png" /></p>
+<p>این کاربر جدید به فایل [&lt;<bdi dir="ltr" class="odt-ltr-term">tomcat</bdi>&gt;\<bdi dir="ltr" class="odt-ltr-term">conf</bdi>\<bdi dir="ltr" class="odt-ltr-term">tomcat-users.xml</bdi>] اضافه خواهد شد:</p>
+<p><img src="images/10000000000000D8000000CCD62F072D.png" width="151" height="143" style="width:4.001cm;height:3.78cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000D8000000CCD62F072D.png" /></p>
+<p>که محتویات آن به شرح زیر است:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-24-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-24-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-24-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-24-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-24-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-24-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-24-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-24-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-24-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-24-10">10</a></span>
+<span class="normal"><a href="#__codelineno-24-11">11</a></span>
+<span class="normal"><a href="#__codelineno-24-12">12</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-24-1" name="__codelineno-24-1"></a><span class="cp">&lt;?xml version=&#39;1.0&#39; encoding=&#39;utf-8&#39;?&gt;</span>
+<a id="__codelineno-24-2" name="__codelineno-24-2"></a><span class="nt">&lt;tomcat-users&gt;</span>
+<a id="__codelineno-24-3" name="__codelineno-24-3"></a><span class="w">  </span><span class="nt">&lt;role</span><span class="w"> </span><span class="na">rolename=</span><span class="s">&quot;tomcat&quot;</span><span class="nt">/&gt;</span>
+<a id="__codelineno-24-4" name="__codelineno-24-4"></a><span class="w">  </span><span class="nt">&lt;role</span><span class="w"> </span><span class="na">rolename=</span><span class="s">&quot;role1&quot;</span><span class="nt">/&gt;</span>
+<a id="__codelineno-24-5" name="__codelineno-24-5"></a><span class="w">  </span><span class="nt">&lt;role</span><span class="w"> </span><span class="na">rolename=</span><span class="s">&quot;manager&quot;</span><span class="nt">/&gt;</span>
+<a id="__codelineno-24-6" name="__codelineno-24-6"></a><span class="w">  </span><span class="nt">&lt;role</span><span class="w"> </span><span class="na">rolename=</span><span class="s">&quot;admin&quot;</span><span class="nt">/&gt;</span>
+<a id="__codelineno-24-7" name="__codelineno-24-7"></a><span class="w">  </span><span class="nt">&lt;user</span><span class="w"> </span><span class="na">username=</span><span class="s">&quot;tomcat&quot;</span><span class="w"> </span><span class="na">password=</span><span class="s">&quot;tomcat&quot;</span><span class="w"> </span><span class="na">roles=</span><span class="s">&quot;tomcat&quot;</span><span class="nt">/&gt;</span>
+<a id="__codelineno-24-8" name="__codelineno-24-8"></a><span class="w">  </span><span class="nt">&lt;user</span><span class="w"> </span><span class="na">username=</span><span class="s">&quot;role1&quot;</span><span class="w"> </span><span class="na">password=</span><span class="s">&quot;tomcat&quot;</span><span class="w"> </span><span class="na">roles=</span><span class="s">&quot;role1&quot;</span><span class="nt">/&gt;</span>
+<a id="__codelineno-24-9" name="__codelineno-24-9"></a><span class="w">  </span><span class="nt">&lt;user</span><span class="w"> </span><span class="na">username=</span><span class="s">&quot;both&quot;</span><span class="w"> </span><span class="na">password=</span><span class="s">&quot;tomcat&quot;</span><span class="w"> </span><span class="na">roles=</span><span class="s">&quot;tomcat,role1&quot;</span><span class="nt">/&gt;</span>
+<a id="__codelineno-24-10" name="__codelineno-24-10"></a><span class="w">  </span><span class="nt">&lt;user</span><span class="w"> </span><span class="na">username=</span><span class="s">&quot;manager&quot;</span><span class="w"> </span><span class="na">password=</span><span class="s">&quot;manager&quot;</span><span class="w"> </span><span class="na">fullName=</span><span class="s">&quot;&quot;</span><span class="w"> </span><span class="na">roles=</span><span class="s">&quot;manager&quot;</span><span class="nt">/&gt;</span>
+<a id="__codelineno-24-11" name="__codelineno-24-11"></a><span class="w">  </span><span class="nt">&lt;user</span><span class="w"> </span><span class="na">username=</span><span class="s">&quot;admin&quot;</span><span class="w"> </span><span class="na">password=</span><span class="s">&quot;admin&quot;</span><span class="w"> </span><span class="na">roles=</span><span class="s">&quot;admin,manager&quot;</span><span class="nt">/&gt;</span>
+<a id="__codelineno-24-12" name="__codelineno-24-12"></a><span class="nt">&lt;/tomcat-users&gt;</span>
+</code></pre></div></td></tr></table></div>
+<ul>
+  <li>خط ۱۰: کاربر [<bdi dir="ltr" class="odt-ltr-term">manager</bdi>] که ایجاد شده است
+  </li>
+</ul>
+
+<p>راه دیگر برای افزودن کاربران، ویرایش مستقیم این فایل است. این روندی است که در صورت فراموشی رمز عبور حساب‌های کاربری مدیر (<strong>&#x27;<bdi dir="ltr" class="odt-ltr-term">admin</bdi>&#x27;</strong> یا <strong>&#x27;<bdi dir="ltr" class="odt-ltr-term">manager</bdi>&#x27;</strong>) باید دنبال کنید.</p>
+<p><span id="tomcat-manager" name="tomcat-manager" class="odt-bookmark-anchor"></span></p>
+<h3 id="233">2.3.3. <span style="color: #4f81bd">مدیریت برنامه‌های وب مستقر شده</span></h3>
+<p>اکنون به صفحه ورود [<bdi dir="ltr" class="odt-ltr-term">http://localhost:8080</bdi>] بازگردیم و پیوند [<bdi dir="ltr" class="odt-ltr-term">Tomcat Manager</bdi>] را دنبال کنیم:</p>
+<p><img src="images/10000000000001530000012EC9798919.png" width="237" height="211" style="width:6.279cm;height:5.59cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001530000012EC9798919.png" /></p>
+<p>سپس به یک صفحه احراز هویت هدایت می‌شویم. ما با نام کاربری <bdi dir="ltr" class="odt-ltr-term">manager / manager</bdi> و رمز عبور <bdi dir="ltr" class="odt-ltr-term">c.a.d</bdi> وارد می‌شویم – کاربری با نقش [<bdi dir="ltr" class="odt-ltr-term">manager</bdi>] که همین الان ایجاد کرده‌ایم. در واقع، تنها کاربری با این نقش می‌تواند از این لینک استفاده کند. در خط ۱۱ از [<bdi dir="ltr" class="odt-ltr-term">tomcat-users.xml</bdi>]، می‌توانیم ببینیم که کاربر [<bdi dir="ltr" class="odt-ltr-term">admin</bdi>] نیز نقش [<bdi dir="ltr" class="odt-ltr-term">manager</bdi>] را دارد. بنابراین ما می‌توانیم از احراز هویت [<bdi dir="ltr" class="odt-ltr-term">admin / admin</bdi>] نیز استفاده کنیم.</p>
+<p><img src="images/10000000000001F8000000D67A462871.png" width="353" height="150" style="width:9.329cm;height:3.96cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F8000000D67A462871.png" /></p>
+<p>صفحه‌ای به ما نمایش داده می‌شود که فهرست برنامه‌های کاربردی را که در حال حاضر در <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> مستقر شده‌اند، لیست می‌کند:</p>
+<p><img src="images/100000000000039F0000016C59E0553F.png" width="649" height="255" style="width:17.17cm;height:6.74cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000039F0000016C59E0553F.png" /></p>
+<p>می‌توانیم با استفاده از فرم‌های موجود در پایین صفحه یک برنامه جدید اضافه کنیم:</p>
+<p><img src="images/100000000000028200000139B2C04842.png" width="449" height="219" style="width:11.89cm;height:5.8cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000028200000139B2C04842.png" /></p>
+<p>در اینجا، می‌خواهیم اپلیکیشن <strong>مثالی</strong> را که قبلاً ساخته‌ایم، در تام‌کت مستقر کنیم. این کار را به شرح زیر انجام می‌دهیم:</p>
+<p><img src="images/100000000000026D000000AABF6A1FE1.png" width="435" height="119" style="width:11.501cm;height:3.15cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000026D000000AABF6A1FE1.png" /></p>
+<table dir="rtl" class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>Context Path
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">/<bdi dir="ltr" class="odt-ltr-term">example</bdi></div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">نام مورد استفاده برای شناسایی برنامه وبی که قرار است مستقر شود</div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>Directory URL
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0"><bdi dir="ltr" class="odt-ltr-term">C:</bdi>\<bdi dir="ltr" class="odt-ltr-term">data</bdi>\2005-2006\<bdi dir="ltr" class="odt-ltr-term">eclipse</bdi>\<bdi dir="ltr" class="odt-ltr-term">dvp-eclipse-tomcat</bdi>\<bdi dir="ltr" class="odt-ltr-term">example</bdi></div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">پوشهٔ برنامهٔ وب</div></td></tr></table>
+
+<p>برای دریافت فایل [<bdi dir="ltr" class="odt-ltr-term">C:</bdi>\<bdi dir="ltr" class="odt-ltr-term">data</bdi>\2005-2006\<bdi dir="ltr" class="odt-ltr-term">eclipse</bdi>\<bdi dir="ltr" class="odt-ltr-term">dvp-eclipse-tomcat</bdi>\<bdi dir="ltr" class="odt-ltr-term">exemple</bdi>\<bdi dir="ltr" class="odt-ltr-term">vues</bdi>\<bdi dir="ltr" class="odt-ltr-term">exemple.html</bdi>]، از <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> فایل‌های <bdi dir="ltr" class="odt-ltr-term">URL</bdi> و [<bdi dir="ltr" class="odt-ltr-term">http://localhost:8080/exemple/vues/exemple.html</bdi>] را درخواست می‌کنیم. بنابراین از <strong>این زمینه</strong> برای نام‌گذاری ریشهٔ درخت دایرکتوری وب‌اپلیکیشن استقرار یافته استفاده می‌شود. ما از دکمهٔ [<bdi dir="ltr" class="odt-ltr-term">Deploy</bdi>] برای استقرار برنامه استفاده می‌کنیم. اگر همه چیز به خوبی پیش برود، صفحهٔ پاسخ زیر را خواهیم دید:</p>
+<p><img src="images/10000000000002D500000062596537D1.png" width="507" height="68" style="width:13.42cm;height:1.81cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002D500000062596537D1.png" /></p>
+<p>و برنامه جدید در لیست برنامه‌های استقرار یافته ظاهر می‌شود:</p>
+<p><img src="images/10000000000003780000013C88A06F9A.png" width="533" height="190" style="width:14.101cm;height:5.02cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003780000013C88A06F9A.png" /></p>
+<p>بیایید در مورد خط موجود در زمینه <strong>/<bdi dir="ltr" class="odt-ltr-term">example</bdi></strong> در بالا توضیح دهیم:</p>
+<table dir="rtl" class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a>/exemple
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">لینک به <bdi dir="ltr" class="odt-ltr-term">http://localhost:8080/exemple</bdi></div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a>Démarrer
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">راه‌اندازی برنامه</div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a>Arrêter
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">برنامه را متوقف می‌کند</div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a>Recharger
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">اپلیکیشن را تازه می‌کند. این کار برای مثال زمانی ضروری است که کلاس‌های خاصی به اپلیکیشن اضافه، تغییر یا حذف شده باشند.</div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a>Undeploy
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">زمینه [/<bdi dir="ltr" class="odt-ltr-term">exemple</bdi>] را حذف می‌کند. برنامه از فهرست برنامه‌های در دسترس ناپدید می‌شود.</div></td></tr></table>
+
+<p>اکنون که برنامه <strong>/<bdi dir="ltr" class="odt-ltr-term">example</bdi></strong> ما مستقر شده است، می‌توانیم چند تست انجام دهیم. ما صفحه [<bdi dir="ltr" class="odt-ltr-term">exemple.html</bdi>] را از طریق <bdi dir="ltr" class="odt-ltr-term">URL</bdi> [<bdi dir="ltr" class="odt-ltr-term">http://localhost:8080/exemple/vues/exemple.html</bdi>] درخواست می‌کنیم:</p>
+<p><img src="images/10000000000001DC000000642B4CDE8F.png" width="333" height="70" style="width:8.819cm;height:1.85cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001DC000000642B4CDE8F.png" /></p>
+<p>راه دیگر برای استقرار یک برنامه وب روی سرور <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> این است که جزئیات وارد شده از طریق رابط وب را در فایلی به نام [<bdi dir="ltr" class="odt-ltr-term">contexte</bdi>].xml، که در پوشه [&lt;<bdi dir="ltr" class="odt-ltr-term">tomcat</bdi>&gt;\<bdi dir="ltr" class="odt-ltr-term">conf</bdi>\<bdi dir="ltr" class="odt-ltr-term">Catalina</bdi>\<bdi dir="ltr" class="odt-ltr-term">localhost</bdi>] قرار دارد، فراهم کنیم، که در آن [<bdi dir="ltr" class="odt-ltr-term">contexte</bdi>] نام برنامه وب است.</p>
+<p>بیایید به رابط مدیریت <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> بازگردیم:</p>
+<p><img src="images/100000000000037A000000B164E93909.png" width="623" height="124" style="width:16.48cm;height:3.281cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000037A000000B164E93909.png" /></p>
+<p>بیایید برنامه [/<bdi dir="ltr" class="odt-ltr-term">exemple</bdi>] را به همراه پیوند آن [<bdi dir="ltr" class="odt-ltr-term">Undeploy</bdi>] حذف کنیم:</p>
+<p><img src="images/10000000000001C30000011A8AD7436E.png" width="316" height="197" style="width:8.35cm;height:5.219cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C30000011A8AD7436E.png" /></p>
+<p>برنامه [/<bdi dir="ltr" class="odt-ltr-term">exemple</bdi>] دیگر در فهرست برنامه‌های فعال نیست. اکنون بیایید فایل زیر را تعریف کنیم: [<bdi dir="ltr" class="odt-ltr-term">exemple.xml</bdi>]:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-32-1">1</a></span>
+<span class="normal"><a href="#__codelineno-32-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-32-1" name="__codelineno-32-1"></a>&lt;Context docBase=&quot;C:/data/2005-2006/eclipse/dvp-eclipse-tomcat/exemple&quot;&gt;
+<a id="__codelineno-32-2" name="__codelineno-32-2"></a>&lt;/Context&gt;
+</code></pre></div></td></tr></table></div>
+<p>فایل <bdi dir="ltr" class="odt-ltr-term">XML</bdi> شامل یک تگ واحد &lt;<strong><bdi dir="ltr" class="odt-ltr-term">Context</bdi></strong>&gt; است که ویژگی <strong><bdi dir="ltr" class="odt-ltr-term">docBase</bdi></strong> آن پوشه‌ای را که حاوی برنامه وب برای استقرار است، تعریف می‌کند. بیایید این فایل را در &lt;<bdi dir="ltr" class="odt-ltr-term">tomcat</bdi>&gt;\<bdi dir="ltr" class="odt-ltr-term">conf</bdi>\<bdi dir="ltr" class="odt-ltr-term">Catalina</bdi>\<bdi dir="ltr" class="odt-ltr-term">localhost</bdi> قرار دهیم:</p>
+<p><img src="images/10000000000000AE000000794B6207F4.png" width="122" height="85" style="width:3.221cm;height:2.24cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000AE000000794B6207F4.png" /></p>
+<p>در صورت لزوم، تامکت را متوقف کرده و مجدداً راه‌اندازی کنید، سپس با استفاده از مدیر تامکت، فهرست برنامه‌های فعال را مشاهده کنید:</p>
+<p><img src="images/10000000000001C800000132175BFB5E.png" width="319" height="214" style="width:8.451cm;height:5.669cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C800000132175BFB5E.png" /></p>
+<p>اپلیکیشن [/<bdi dir="ltr" class="odt-ltr-term">exemple</bdi>] واقعاً موجود است. بیایید از طریق یک مرورگر به <bdi dir="ltr" class="odt-ltr-term">URL</bdi> دسترسی پیدا کنیم:</p>
+<p>[<bdi dir="ltr" class="odt-ltr-term">http://localhost:8080/exemple/vues/exemple.html</bdi>]:</p>
+<p>یک برنامه وب که به این روش مستقر شده است را می‌توان به همان روشی که قبلاً بود، با استفاده از لینک [<bdi dir="ltr" class="odt-ltr-term">Undeploy</bdi>] از لیست برنامه‌های مستقر شده حذف کرد:</p>
+<p><img src="images/10000000000001D40000006870F2C34A.png" width="328" height="73" style="width:8.67cm;height:1.926cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001D40000006870F2C34A.png" /></p>
+<p><img src="images/100000000000037A000000B164E93909.png" width="623" height="124" style="width:16.48cm;height:3.281cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000037A000000B164E93909.png" /></p>
+<p>در این حالت، فایل [<bdi dir="ltr" class="odt-ltr-term">exemple.xml</bdi>] به طور خودکار از پوشه [&lt;<bdi dir="ltr" class="odt-ltr-term">tomcat</bdi>&gt;\<bdi dir="ltr" class="odt-ltr-term">conf</bdi>\<bdi dir="ltr" class="odt-ltr-term">Catalina</bdi>\<bdi dir="ltr" class="odt-ltr-term">localhost</bdi>] حذف می‌شود.</p>
+<p>در نهایت، برای استقرار یک برنامه وب در داخل <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi>، می‌توانید زمینه (<bdi dir="ltr" class="odt-ltr-term">context</bdi>) آن را در فایل [&lt;<bdi dir="ltr" class="odt-ltr-term">tomcat</bdi>&gt;\<bdi dir="ltr" class="odt-ltr-term">conf</bdi>\<bdi dir="ltr" class="odt-ltr-term">server.xml</bdi>] نیز تعریف کنید. در اینجا به جزئیات بیشتر این موضوع نمی‌پردازیم.</p>
+<p><span id="page-accueil" name="page-accueil" class="odt-bookmark-anchor"></span></p>
+<h3 id="234">2.3.4. <span style="color: #4f81bd">برنامه وب با یک صفحه اصلی</span></h3>
+<p>وقتی <bdi dir="ltr" class="odt-ltr-term">URL</bdi> [<bdi dir="ltr" class="odt-ltr-term">http://localhost:8080/exemple/</bdi>] را درخواست می‌کنیم، پاسخ زیر را دریافت می‌کنیم:</p>
+<p><img src="images/1000000000000191000000F3E3DA4EFD.png" width="281" height="170" style="width:7.43cm;height:4.5cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000191000000F3E3DA4EFD.png" /></p>
+<p>این نتیجه به پیکربندی <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> بستگی دارد. در نسخه‌های قبلی، ما محتوای دایرکتوری فیزیکی برای برنامه [/<bdi dir="ltr" class="odt-ltr-term">exemple</bdi>] را دریافت می‌کردیم. خوب است که <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> اکنون به طور پیش‌فرض از نمایش این اطلاعات جلوگیری می‌کند.</p>
+<p>ما می‌توانیم اطمینان حاصل کنیم که وقتی زمینه درخواست می‌شود، چیزی که به آن صفحه اصلی گفته می‌شود نمایش داده شود. برای این کار، فایلی به نام [<bdi dir="ltr" class="odt-ltr-term">web.xml</bdi>] ایجاد می‌کنیم و آن را در پوشهٔ &lt;<bdi dir="ltr" class="odt-ltr-term">example</bdi>&gt;\<bdi dir="ltr" class="odt-ltr-term">WEB-INF</bdi> قرار می‌دهیم، که در آن &lt;<bdi dir="ltr" class="odt-ltr-term">example</bdi>&gt; پوشهٔ فیزیکی برنامهٔ وب [/<bdi dir="ltr" class="odt-ltr-term">exemple</bdi>] است. فایل به شرح زیر است:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-33-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-33-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-33-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-33-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-33-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-33-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-33-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-33-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-33-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-33-10">10</a></span>
+<span class="normal"><a href="#__codelineno-33-11">11</a></span>
+<span class="normal"><a href="#__codelineno-33-12">12</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-33-1" name="__codelineno-33-1"></a><span class="cp">&lt;?xml version=&quot;1.0&quot; encoding=&quot;ISO-8859-1&quot;?&gt;</span>
+<a id="__codelineno-33-2" name="__codelineno-33-2"></a><span class="nt">&lt;web-app</span><span class="w"> </span><span class="na">xmlns=</span><span class="s">&quot;http://java.sun.com/xml/ns/j2ee&quot;</span>
+<a id="__codelineno-33-3" name="__codelineno-33-3"></a><span class="w">    </span><span class="na">xmlns:xsi=</span><span class="s">&quot;http://www.w3.org/2001/XMLSchema-instance&quot;</span>
+<a id="__codelineno-33-4" name="__codelineno-33-4"></a><span class="w">    </span><span class="na">xsi:schemaLocation=</span><span class="s">&quot;http://java.sun.com/xml/ns/j2ee http://java.sun.com/xml/ns/j2ee/web-app_2_4.xsd&quot;</span>
+<a id="__codelineno-33-5" name="__codelineno-33-5"></a><span class="w">    </span><span class="na">version=</span><span class="s">&quot;2.4&quot;</span><span class="nt">&gt;</span>
+<a id="__codelineno-33-6" name="__codelineno-33-6"></a>
+<a id="__codelineno-33-7" name="__codelineno-33-7"></a><span class="w">  </span><span class="nt">&lt;display-name&gt;</span>Application<span class="w"> </span>Exemple<span class="nt">&lt;/display-name&gt;</span>
+<a id="__codelineno-33-8" name="__codelineno-33-8"></a><span class="w">  </span><span class="nt">&lt;description&gt;</span>Application<span class="w"> </span>web<span class="w"> </span>minimale<span class="nt">&lt;/description&gt;</span>
+<a id="__codelineno-33-9" name="__codelineno-33-9"></a><span class="w">    </span><span class="nt">&lt;welcome-file-list&gt;</span>
+<a id="__codelineno-33-10" name="__codelineno-33-10"></a><span class="w">        </span><span class="nt">&lt;welcome-file&gt;</span>/vues/exemple.html<span class="nt">&lt;/welcome-file&gt;</span>
+<a id="__codelineno-33-11" name="__codelineno-33-11"></a><span class="w">    </span><span class="nt">&lt;/welcome-file-list&gt;</span><span class="w">    </span>
+<a id="__codelineno-33-12" name="__codelineno-33-12"></a><span class="nt">&lt;/web-app&gt;</span>
+</code></pre></div></td></tr></table></div>
+<ul>
+  <li>خطوط ۲–۵: تگ ریشه &lt;<bdi dir="ltr" class="odt-ltr-term">web-app</bdi>&gt; با ویژگی‌هایی که از فایل [<bdi dir="ltr" class="odt-ltr-term">web.xml</bdi>] در برنامه [/<bdi dir="ltr" class="odt-ltr-term">admin</bdi>] روی <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> (&lt;<bdi dir="ltr" class="odt-ltr-term">tomcat</bdi>&gt;/<bdi dir="ltr" class="odt-ltr-term">server/webapps/admin/WEB-INF/web.xml</bdi>).
+  </li>
+  <li>خط ۷: نام نمایشی برنامه وب. این نامی است که آزادانه انتخاب می‌شود و محدودیت‌های کمتری نسبت به نام زمینه برنامه دارد. برای مثال، می‌تواند شامل فاصله‌ها باشد، که در نام زمینه امکان‌پذیر نیست. این نام، برای مثال، توسط مدیر تام‌کت نمایش داده می‌شود:
+  </li>
+</ul>
+
+<p><img src="images/10000000000002B40000011E5A2894F7.png" width="346" height="143" style="width:9.155cm;height:3.784cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002B40000011E5A2894F7.png" /></p>
+<ul>
+  <li>خط ۸: توضیحات وب‌اپلیکیشن. این متن سپس می‌تواند به‌صورت برنامه‌ای بازیابی شود.
+  </li>
+  <li>خطوط ۹–۱۱: لیست فایل‌های خوش‌آمدگویی. تگ &lt;<bdi dir="ltr" class="odt-ltr-term">welcome-file-list</bdi>&gt; برای تعریف لیست نماهایی که هنگام درخواست یک مشتری برای زمینهٔ برنامه ارائه می‌شوند، استفاده می‌شود. ممکن است چندین نما وجود داشته باشد. اولین مورد یافت‌شده به کلاینت ارائه می‌شود. در اینجا ما فقط یک مورد داریم: [/<bdi dir="ltr" class="odt-ltr-term">vues/exemple.html</bdi>]. بنابراین، هنگامی که کلاینتی <bdi dir="ltr" class="odt-ltr-term">URL</bdi> [/<bdi dir="ltr" class="odt-ltr-term">exemple</bdi>] را درخواست می‌کند، در واقع <bdi dir="ltr" class="odt-ltr-term">URL</bdi> [/<bdi dir="ltr" class="odt-ltr-term">exemple/vues/exemple.html</bdi>] به او ارائه می‌شود.
+  </li>
+</ul>
+
+<p>بیایید این فایل، [<bdi dir="ltr" class="odt-ltr-term">web.xml</bdi>]، را در &lt;<bdi dir="ltr" class="odt-ltr-term">example</bdi>&gt;\<bdi dir="ltr" class="odt-ltr-term">WEB-INF</bdi> ذخیره کنیم:</p>
+<p><img src="images/10000000000000840000006B02778D21.png" width="105" height="85" style="width:2.79cm;height:2.26cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000840000006B02778D21.png" /></p>
+<p>اگر <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> هنوز در حال اجرا باشد، می‌توان با استفاده از لینک [<bdi dir="ltr" class="odt-ltr-term">Recharger</bdi>] آن را مجبور به بارگذاری مجدد برنامه وب [/<bdi dir="ltr" class="odt-ltr-term">exemple</bdi>] کرد:</p>
+<p><img src="images/100000000000037800000050429BCF05.png" width="622" height="56" style="width:16.45cm;height:1.48cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000037800000050429BCF05.png" /></p>
+<p>در طول این عملیات «بارگذاری مجدد»، تام‌کت فایل [<bdi dir="ltr" class="odt-ltr-term">web.xml</bdi>] را که در داخل [&lt;<bdi dir="ltr" class="odt-ltr-term">exemple</bdi>&gt;\<bdi dir="ltr" class="odt-ltr-term">WEB-INF</bdi>] قرار دارد، مجدداً می‌خواند، در صورتی که وجود داشته باشد. در اینجا این مورد صدق می‌کند. اگر تام‌کت متوقف شده است، آن را مجدداً راه‌اندازی کنید.</p>
+<p>با استفاده از یک مرورگر وب، بیایید فایل‌های <bdi dir="ltr" class="odt-ltr-term">URL</bdi> و [<bdi dir="ltr" class="odt-ltr-term">http://localhost:8080/exemple/</bdi>] را درخواست کنیم:</p>
+<p><img src="images/100000000000017F0000006436197B67.png" width="268" height="70" style="width:7.091cm;height:1.85cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000017F0000006436197B67.png" /></p>
+<p>مکانیزم فایل میزبان کار کرده است.</p>
+<h2 id="24">2.4. <span style="color: #4f81bd">نصب اکلیپس</span></h2>
+<p>ایکلپس یک محیط توسعه چندزبانه است. این نرم‌افزار به طور گسترده در توسعه جاوا استفاده می‌شود. ایکلپس ابزاری قابل توسعه از طریق افزودن ابزارهایی به نام پلاگین است. تعداد زیادی پلاگین در دسترس وجود دارد و این همان چیزی است که ایکلپس را تا این حد قدرتمند می‌کند.</p>
+<p>ایکلپس در آدرس [<bdi dir="ltr" class="odt-ltr-term">http://www.eclipse.org/downloads/</bdi>] در دسترس است:</p>
+<p><img src="images/10000000000002C0000000E0CF431884.png" width="493" height="157" style="width:13.04cm;height:4.15cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002C0000000E0CF431884.png" /></p>
+<p>ما می‌خواهیم از اکلیپس برای توسعه وب جاوا استفاده کنیم. چندین افزونه برای این منظور در دسترس است. آنها به بررسی سینتکس صفحات <bdi dir="ltr" class="odt-ltr-term">JSP</bdi>، فایل‌های <bdi dir="ltr" class="odt-ltr-term">XML</bdi> و غیره کمک می‌کنند و امکان تست یک اپلیکیشن وب را در داخل اکلیپس فراهم می‌آورند. ما از یکی از این افزونه‌ها به نام <strong>بسته ابزارهای وب (<bdi dir="ltr" class="odt-ltr-term">Web Tools Package</bdi>) (<bdi dir="ltr" class="odt-ltr-term">WTP</bdi>)</strong> استفاده خواهیم کرد. رویهٔ استاندارد نصب اِکلِپس معمولاً به شرح زیر است:</p>
+<ol>
+  <li>نصب اکلیپس
+  </li>
+  <li>نصب افزونه‌های مورد نیاز
+  </li>
+</ol>
+
+<p>خود پلاگین <bdi dir="ltr" class="odt-ltr-term">WTP</bdi> به پلاگین‌های دیگری نیاز دارد که نصب آن را نسبتاً پیچیده می‌کند. بنابراین، وب‌سایت اکلیپس بسته‌ای را ارائه می‌دهد که شامل پلتفرم توسعه اکلیپس و افزونه <bdi dir="ltr" class="odt-ltr-term">WTP</bdi> به همراه تمام افزونه‌های دیگری است که این افزونه به آن‌ها نیاز دارد. این بسته در وب‌سایت اکلیپس (مه ۲۰۰۶) در آدرس [<bdi dir="ltr" class="odt-ltr-term">http://download.eclipse.org/webtools/downloads/</bdi>] در دسترس است:</p>
+<p><img src="images/1000000000000222000000CEEEA1B6D1.png" width="382" height="144" style="width:10.111cm;height:3.821cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000222000000CEEEA1B6D1.png" /></p>
+<p>بیایید لینک [1.0.2] بالا را دنبال کنیم:</p>
+<p>ما بسته [wtp] را با استفاده از لینک بالا دانلود می‌کنیم. فایل فشرده‌شده حاصل شامل موارد زیر است:</p>
+<p><img src="images/1000000000000325000000B3217D7C34.png" width="564" height="125" style="width:14.91cm;height:3.314cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000325000000B3217D7C34.png" /></p>
+<p><img src="images/100000000000014D00000089692CD041.png" width="233" height="96" style="width:6.17cm;height:2.54cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000014D00000089692CD041.png" /></p>
+<p>به‌سادگی این محتوا را در یک پوشه استخراج کنید. از این پس این پوشه را &lt;<bdi dir="ltr" class="odt-ltr-term">eclipse</bdi>&gt; می‌نامیم. محتویات آن به شرح زیر است:</p>
+<p><img src="images/10000000000000D100000135B80A0BE7.png" width="105" height="155" style="width:2.766cm;height:4.089cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000D100000135B80A0BE7.png" /></p>
+<p>[<bdi dir="ltr" class="odt-ltr-term">eclipse.exe</bdi>] فایل اجرایی است و [<bdi dir="ltr" class="odt-ltr-term">eclipse.ini</bdi>] فایل پیکربندی آن است. بیایید نگاهی به محتویات دومی بیندازیم:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-34-1">1</a></span>
+<span class="normal"><a href="#__codelineno-34-2">2</a></span>
+<span class="normal"><a href="#__codelineno-34-3">3</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-34-1" name="__codelineno-34-1"></a>-vmargs
+<a id="__codelineno-34-2" name="__codelineno-34-2"></a>-Xms40m
+<a id="__codelineno-34-3" name="__codelineno-34-3"></a>-Xmx256m
+</code></pre></div></td></tr></table></div>
+<p>این آرگومان‌ها به صورت زیر هنگام راه‌اندازی اکلیپس استفاده می‌شوند:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-35-1" name="__codelineno-35-1" href="#__codelineno-35-1"></a>eclipse.exe -vmargs -Xms40m -Xmx256m
+</code></pre></div>
+<p>ما می‌توانیم با ایجاد یک میانبر که اکلیپس را با همین آرگومان‌ها اجرا می‌کند، به نتیجه مشابهی با فایل .ini دست یابیم. بیایید آن‌ها را توضیح دهیم:</p>
+<ul>
+  <li><b>-<bdi dir="ltr" class="odt-ltr-term">vmargs</bdi></b>: نشان می‌دهد که آرگومان‌های بعدی برای ماشین مجازی جاوایی هستند که اکلپس را اجرا می‌کند. اکلپس در واقع یک برنامهٔ جاوا است.
+  </li>
+  <li><b>-<bdi dir="ltr" class="odt-ltr-term">Xms40m</bdi></b>: ؟
+  </li>
+  <li><b>-<bdi dir="ltr" class="odt-ltr-term">Xmx256m</bdi></b>: اندازه حافظه (به مگابایت) اختصاص‌یافته به ماشین مجازی جاوایی (<bdi dir="ltr" class="odt-ltr-term">JVM</bdi>) که اکلپس را اجرا می‌کند، تعیین می‌کند. به طور پیش‌فرض، این مقدار ۲۵۶ مگابایت است، همانطور که در اینجا نشان داده شده است. اگر سیستم اجازه دهد، ۵۱۲ مگابایت ارجح است.
+  </li>
+</ul>
+
+<p>این آرگومان‌ها به <bdi dir="ltr" class="odt-ltr-term">JVM</bdi> که اکلپس را اجرا می‌کند، ارسال می‌شوند. <bdi dir="ltr" class="odt-ltr-term">JVM</bdi> توسط فایلی به نام [<bdi dir="ltr" class="odt-ltr-term">java.exe</bdi>] یا [<bdi dir="ltr" class="odt-ltr-term">javaw.exe</bdi>] نمایش داده می‌شود. این فایل چگونه مکان‌یابی می‌شود؟ در واقع، به روش‌های مختلفی مکان‌یابی می‌شود:</p>
+<ol>
+  <li>در فایل <bdi dir="ltr" class="odt-ltr-term">PATH</bdi> درون دایرکتوری <bdi dir="ltr" class="odt-ltr-term">OS</bdi>
+  </li>
+  <li>در پوشه &lt;<bdi dir="ltr" class="odt-ltr-term">JAVA_HOME</bdi>&gt;/<bdi dir="ltr" class="odt-ltr-term">jre/bin</bdi>، که در آن <bdi dir="ltr" class="odt-ltr-term">JAVA_HOME</bdi> یک متغیر سیستم است که پوشه ریشه یک <bdi dir="ltr" class="odt-ltr-term">JDK</bdi> را تعریف می‌کند.
+  </li>
+  <li>به مسیری که به صورت آرگومان به <bdi dir="ltr" class="odt-ltr-term">Eclipse</bdi> در قالب -vm &lt;<bdi dir="ltr" class="odt-ltr-term">path</bdi>&gt;\<bdi dir="ltr" class="odt-ltr-term">javaw.exe</bdi> ارسال می‌شود
+  </li>
+</ol>
+
+<p>راه حل دوم ارجح است، زیرا دو راه حل دیگر به تغییرات غیرقابل پیش‌بینی در نصب‌های بعدی برنامه‌ها بستگی دارند که ممکن است یا <bdi dir="ltr" class="odt-ltr-term">PATH</bdi> را در <bdi dir="ltr" class="odt-ltr-term">OS</bdi> تغییر دهد یا متغیر <bdi dir="ltr" class="odt-ltr-term">JAVA</bdi>_HOME را تغییر دهد.</p>
+<p>بنابراین ما میانبر زیر را ایجاد می‌کنیم:</p>
+<p><img src="images/100000000000015D000000F3E7CBEB9D.png" width="244" height="170" style="width:6.459cm;height:4.5cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000015D000000F3E7CBEB9D.png" /></p>
+<table dir="rtl" class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-36-1" name="__codelineno-36-1" href="#__codelineno-36-1"></a>cible
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">&lt;<bdi dir="ltr" class="odt-ltr-term">eclipse</bdi>&gt;\<bdi dir="ltr" class="odt-ltr-term">eclipse.exe -vm</bdi> &quot;<bdi dir="ltr" class="odt-ltr-term">C:</bdi>\<bdi dir="ltr" class="odt-ltr-term">Program Files</bdi>\<bdi dir="ltr" class="odt-ltr-term">Java</bdi>\<bdi dir="ltr" class="odt-ltr-term">jre1.5.0</bdi>_06\bin\<bdi dir="ltr" class="odt-ltr-term">javaw.exe</bdi>&quot; -<bdi dir="ltr" class="odt-ltr-term">vmargs -Xms40m -Xmx512m</bdi></div></td></tr><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-37-1" name="__codelineno-37-1" href="#__codelineno-37-1"></a>Démarrer dans
+</code></pre></div>
+</div></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><div style="margin:0 0 0.5em 0">پوشه نصب اکلیپس &lt;<bdi dir="ltr" class="odt-ltr-term">eclipse</bdi>&gt;</div></td></tr></table>
+
+<p>پس از انجام این کار، اکلیپس را با استفاده از این میانبر اجرا کنید. کادر محاوره‌ای زیر ظاهر می‌شود:</p>
+<p><img src="images/10000000000001B1000000EE017F9FA4.png" width="303" height="167" style="width:8.02cm;height:4.41cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001B1000000EE017F9FA4.png" /></p>
+<p>[<bdi dir="ltr" class="odt-ltr-term">workspace</bdi>] یک فضای کاری (<bdi dir="ltr" class="odt-ltr-term">workspace</bdi>) است. بیایید مقادیر پیش‌فرض ارائه‌شده را بپذیریم. به‌طور پیش‌فرض، پروژه‌های <bdi dir="ltr" class="odt-ltr-term">Eclipse</bdi> در پوشه &lt;<bdi dir="ltr" class="odt-ltr-term">workspace</bdi>&gt; مشخص‌شده در این کادر محاوره‌ای ایجاد خواهند شد. راهی برای تغییر این رفتار وجود دارد. کاری که ما به‌طور سیستماتیک انجام خواهیم داد همین است. بنابراین، پاسخ داده‌شده در این کادر محاوره‌ای مهم نیست.</p>
+<p>پس از تکمیل این مرحله، محیط توسعه اکلیپس نمایش داده می‌شود:</p>
+<p><img src="images/100000000000014100000091A46A2596.png" width="225" height="101" style="width:5.941cm;height:2.679cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000014100000091A46A2596.png" /></p>
+<p>ما نمای [<bdi dir="ltr" class="odt-ltr-term">Welcome</bdi>] را همانطور که در بالا پیشنهاد شد، می‌بندیم:</p>
+<p><img src="images/10000000000001BB000000A0D3E0E64C.png" width="310" height="112" style="width:8.2cm;height:2.96cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001BB000000A0D3E0E64C.png" /></p>
+<p>قبل از ایجاد یک پروژه جاوا، اکلیپس را پیکربندی می‌کنیم تا <bdi dir="ltr" class="odt-ltr-term">JDK</bdi> مورد استفاده برای کامپایل پروژه‌های جاوا را مشخص کند. برای این کار، گزینه [<bdi dir="ltr" class="odt-ltr-term">Window / Preferences / Java / Installed JREs</bdi> ] را انتخاب می‌کنیم:</p>
+<p><img src="images/100000000000023F00000131E878E6BA.png" width="403" height="214" style="width:10.65cm;height:5.65cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000023F00000131E878E6BA.png" /></p>
+<p>معمولاً، <bdi dir="ltr" class="odt-ltr-term">JRE</bdi> (محیط اجرایی جاوا) که برای راه‌اندازی خود <bdi dir="ltr" class="odt-ltr-term">Eclipse</bdi> استفاده شده است، باید در لیست <bdi dir="ltr" class="odt-ltr-term">JRE</bdi> ظاهر شود. این معمولاً تنها مورد خواهد بود. می‌توان با استفاده از دکمه [<bdi dir="ltr" class="odt-ltr-term">Add</bdi>]، موارد <bdi dir="ltr" class="odt-ltr-term">JRE</bdi> را اضافه کرد. سپس باید ریشه مورد <bdi dir="ltr" class="odt-ltr-term">JRE</bdi> را مشخص کنید. از سوی دیگر، دکمه [<bdi dir="ltr" class="odt-ltr-term">Search</bdi>]، جستجویی برای <bdi dir="ltr" class="odt-ltr-term">JREs</bdi> را روی هارد دیسک آغاز می‌کند. این یک راه خوب برای پی بردن به وضعیت فایل‌های <bdi dir="ltr" class="odt-ltr-term">JREs</bdi> است که نصب کرده و سپس هنگام ارتقا به نسخه جدیدتر، فراموش می‌کنید که آن‌ها را حذف نصب کنید. در بالا، <bdi dir="ltr" class="odt-ltr-term">JRE</bdi> تیک‌خورده همان چیزی است که برای کامپایل و اجرای پروژه‌های جاوا استفاده خواهد شد.</p>
+<p><bdi dir="ltr" class="odt-ltr-term">JRE</bdi> که در مثال‌های ما استفاده خواهد شد، همان نسخه‌ای است که در بخش<a href="#jdk15"><u><span style="color: #0563c1"> 2.1</span></u></a> نصب شده و برای راه‌اندازی اکلیپس نیز به کار رفته است. با دوبار کلیک روی آن، پنجرهٔ ویژگی‌ها (<bdi dir="ltr" class="odt-ltr-term">Properties</bdi>) باز می‌شود:</p>
+<p><img src="images/10000000000001F400000094CFF7D00F.png" width="350" height="104" style="width:9.26cm;height:2.739cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F400000094CFF7D00F.png" /></p>
+<p>اکنون، بیایید یک پروژه جاوا [<bdi dir="ltr" class="odt-ltr-term">File / New / Project</bdi>] ایجاد کنیم:</p>
+<table dir="rtl" class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><img src="images/10000000000001FA0000005A44BC86CD.png" width="354" height="63" style="display:inline-block; margin:4px;width:9.37cm;height:1.67cm;" class="odt-zoomable" data-zoom-src="images/10000000000001FA0000005A44BC86CD.png" /></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><img src="images/10000000000000F200000145272DC3F6.png" width="169" height="228" style="display:inline-block; margin:4px;width:4.48cm;height:6.02cm;" class="odt-zoomable" data-zoom-src="images/10000000000000F200000145272DC3F6.png" /></td></tr></table>
+
+<p>[<bdi dir="ltr" class="odt-ltr-term">Java Project</bdi>] را انتخاب کنید، سپس [<bdi dir="ltr" class="odt-ltr-term">Next</bdi>] -&gt;</p>
+<p><img src="images/10000000000002CA00000172C0429BFF.png" width="357" height="185" style="width:9.446cm;height:4.895cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002CA00000172C0429BFF.png" /></p>
+<p>در [2]، یک پوشه خالی را مشخص می‌کنیم که پروژه جاوا در آن نصب خواهد شد. در [1]، به پروژه یک نام می‌دهیم. لازم نیست که نام آن مطابق نام پوشه‌اش باشد، همان‌طور که مثال بالا ممکن است نشان دهد. پس از انجام این کار، از دکمه [<bdi dir="ltr" class="odt-ltr-term">Finish</bdi>] برای تکمیل جادوگر ایجاد استفاده می‌کنیم. این به معنای پذیرش مقادیر پیش‌فرض پیشنهادی در صفحات بعدی جادوگر است.</p>
+<p>اکنون ما یک اسکلت پروژه جاوا داریم:</p>
+<p><img src="images/10000000000000FF000000B838BB0DCE.png" width="178" height="129" style="width:4.72cm;height:3.41cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000FF000000B838BB0DCE.png" /></p>
+<p>روی پروژه [<bdi dir="ltr" class="odt-ltr-term">test1</bdi>] کلیک راست کرده و یک کلاس جاوا ایجاد کنید:</p>
+<p><img src="images/10000000000001EC00000098F9362CED.png" width="344" height="107" style="width:9.11cm;height:2.82cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001EC00000098F9362CED.png" /></p>
+<p><img src="images/10000000000002EC00000256F45BCA6B.png" width="374" height="299" style="width:9.895cm;height:7.911cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002EC00000256F45BCA6B.png" /></p>
+<ul>
+  <li>در [1]، پوشه‌ای که کلاس در آن ایجاد می‌شود. به‌طور پیش‌فرض، اکلیپس پوشه پروژهٔ جاری را پیشنهاد می‌دهد.
+  </li>
+  <li>در [2]، پکیجی که کلاس در آن قرار خواهد گرفت
+  </li>
+  <li>در [3]، نام کلاس
+  </li>
+  <li>در [4]، مشخص می‌کنیم که متد استاتیک [<bdi dir="ltr" class="odt-ltr-term">main</bdi>] باید ایجاد شود
+  </li>
+</ul>
+
+<p>ما با [<bdi dir="ltr" class="odt-ltr-term">Finish</bdi>] جادوگر را تأیید می‌کنیم. سپس پروژه با یک کلاس تقویت می‌شود:</p>
+<p><img src="images/10000000000000FA0000007FE202980F.png" width="175" height="89" style="width:4.63cm;height:2.35cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000FA0000007FE202980F.png" /></p>
+<p>ایکلپس اسکلت کلاس را تولید کرده است. می‌توان با دوبار کلیک روی [<bdi dir="ltr" class="odt-ltr-term">Test1.java</bdi>] در بالا به آن دسترسی پیدا کرد:</p>
+<p><img src="images/1000000000000183000000FB18D1EB70.png" width="271" height="176" style="width:7.17cm;height:4.65cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000183000000FB18D1EB70.png" /></p>
+<p>ما کد بالا را به شرح زیر اصلاح می‌کنیم:</p>
+<p><img src="images/1000000000000182000000A72DD0FDB4.png" width="309" height="133" style="width:8.17cm;height:3.53cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000182000000A72DD0FDB4.png" /></p>
+<p>ما برنامه [<bdi dir="ltr" class="odt-ltr-term">Test1.java</bdi>]: [<bdi dir="ltr" class="odt-ltr-term">clic droit sur Test1.java</bdi> -&gt; <bdi dir="ltr" class="odt-ltr-term">Run As</bdi> -&gt; <bdi dir="ltr" class="odt-ltr-term">Java Application</bdi>] را اجرا می‌کنیم </p>
+<p><img src="images/1000000000000236000001DC862D21E9.png" width="396" height="333" style="width:10.479cm;height:8.819cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000236000001DC862D21E9.png" /></p>
+<p>نتیجه اجرای برنامه در پنجره [<bdi dir="ltr" class="odt-ltr-term">Console</bdi>] نمایش داده می‌شود:</p>
+<p><img src="images/10000000000002320000005BDE353695.png" width="393" height="63" style="width:10.41cm;height:1.679cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002320000005BDE353695.png" /></p>
+<p><span id="tomcat-eclipse" name="tomcat-eclipse" class="odt-bookmark-anchor"></span></p>
+<h2 id="25-tomcat-eclipse">2.5. <span style="color: #4f81bd">یکپارچه‌سازی <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> و <bdi dir="ltr" class="odt-ltr-term">Eclipse</bdi></span></h2>
+<p>برای کار با <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> در حالی که در <bdi dir="ltr" class="odt-ltr-term">Eclipse</bdi> باقی می‌مانیم، باید این سرور را در پیکربندی <bdi dir="ltr" class="odt-ltr-term">Eclipse</bdi> اعلام کنیم. برای این کار، گزینه [<bdi dir="ltr" class="odt-ltr-term">File / New / Other</bdi>] را انتخاب می‌کنیم. سپس ویزارد زیر به ما نمایش داده می‌شود:</p>
+<p><img src="images/10000000000000C7000000F4CA73BB15.png" width="139" height="171" style="width:3.679cm;height:4.521cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000C7000000F4CA73BB15.png" /></p>
+<p>ما ایجاد یک سرور جدید را انتخاب می‌کنیم. آیکون [<bdi dir="ltr" class="odt-ltr-term">Server</bdi>] را در بالا انتخاب کرده و سپس [<bdi dir="ltr" class="odt-ltr-term">Next</bdi>] را انتخاب می‌کنیم:</p>
+<p>افزودن سرور منجر به ایجاد یک پوشه در کاوشگر پروژه اکلیپس می‌شود:</p>
+<p>برای مدیریت <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> از داخل <bdi dir="ltr" class="odt-ltr-term">Eclipse</bdi>، نمای [<bdi dir="ltr" class="odt-ltr-term">Servers</bdi>] را با استفاده از گزینه [<bdi dir="ltr" class="odt-ltr-term">Window</bdi> -&gt; <bdi dir="ltr" class="odt-ltr-term">Show View</bdi> -&gt; <bdi dir="ltr" class="odt-ltr-term">Other</bdi> -&gt; <bdi dir="ltr" class="odt-ltr-term">Server</bdi>] باز می‌کنیم:</p>
+<p><img src="images/10000000000000FB0000009DD4B4489A.png" width="176" height="110" style="width:4.65cm;height:2.909cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000FB0000009DD4B4489A.png" /></p>
+<p><img src="images/10000000000001230000011168B562B8.png" width="204" height="191" style="width:5.39cm;height:5.061cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001230000011168B562B8.png" /></p>
+<p>[<bdi dir="ltr" class="odt-ltr-term">OK</bdi>] را انتخاب کنید. سپس نمای [<bdi dir="ltr" class="odt-ltr-term">Servers</bdi>] ظاهر می‌شود:</p>
+<p><img src="images/10000000000002310000005B1BD0BD52.png" width="393" height="63" style="width:10.389cm;height:1.679cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002310000005B1BD0BD52.png" /></p>
+<p>تمام سرورهای ثبت‌شده در این نما نمایش داده می‌شوند؛ در این مورد، سرور <bdi dir="ltr" class="odt-ltr-term">Tomcat 5.5</bdi> که همین‌الان ثبت کرده‌ایم. با کلیک راست روی آن، به دستورات راه‌اندازی، توقف و راه‌اندازی مجدد سرور دسترسی پیدا می‌کنید:</p>
+<p><img src="images/10000000000001D4000000FF666264AC.png" width="328" height="178" style="width:8.67cm;height:4.72cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001D4000000FF666264AC.png" /></p>
+<p>در بالا، ما سرور را راه‌اندازی می‌کنیم. با راه‌اندازی آن، تعدادی لاگ به نمای [<bdi dir="ltr" class="odt-ltr-term">Console</bdi>] نوشته می‌شود:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-38-1">1</a></span>
+<span class="normal"><a href="#__codelineno-38-2">2</a></span>
+<span class="normal"><a href="#__codelineno-38-3">3</a></span>
+<span class="normal"><a href="#__codelineno-38-4">4</a></span>
+<span class="normal"><a href="#__codelineno-38-5">5</a></span>
+<span class="normal"><a href="#__codelineno-38-6">6</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-38-1" name="__codelineno-38-1"></a>11 mai 2006 15:31:16 org.apache.catalina.core.AprLifecycleListener lifecycleEvent
+<a id="__codelineno-38-2" name="__codelineno-38-2"></a>INFO: The Apache Tomcat Native library which allows optimal performance in production environments was not found on the java.library.path: C:\Program Files\Java\jre1.5.0_06\bin;.;C:\WINDOWS\system32;...
+<a id="__codelineno-38-3" name="__codelineno-38-3"></a>11 mai 2006 15:31:16 org.apache.coyote.http11.Http11BaseProtocol init
+<a id="__codelineno-38-4" name="__codelineno-38-4"></a>INFO: Initialisation de Coyote HTTP/1.1 sur http-8080
+<a id="__codelineno-38-5" name="__codelineno-38-5"></a>...
+<a id="__codelineno-38-6" name="__codelineno-38-6"></a>INFO: Server startup in 1641 ms
+</code></pre></div></td></tr></table></div>
+<p>درک این لاگ‌ها کمی به عادت نیاز دارد. در حال حاضر به جزئیات آن‌ها نمی‌پردازیم. با این حال، مهم است که بررسی کنید که آن‌ها هیچ خطای بارگذاری زمینه را نشان نمی‌دهند. هنگام راه‌اندازی، سرور <bdi dir="ltr" class="odt-ltr-term">Tomcat/Eclipse</bdi> تلاش می‌کند تا زمینه‌های (<bdi dir="ltr" class="odt-ltr-term">contexts</bdi>) برنامه‌های تحت مدیریت خود را بارگذاری کند. بارگذاری زمینه یک برنامه شامل پردازش فایل [<bdi dir="ltr" class="odt-ltr-term">web.xml</bdi>] آن و بارگذاری یک یا چند کلاس که آن را اولیه می‌کنند، می‌باشد. سپس چندین نوع خطا ممکن است رخ دهد:</p>
+<ul>
+  <li>فایل [<bdi dir="ltr" class="odt-ltr-term">web.xml</bdi>] حاوی یک خطای نحوی است. این رایج‌ترین خطا است. توصیه می‌شود از ابزاری استفاده کنید که قادر به اعتبارسنجی یک سند <bdi dir="ltr" class="odt-ltr-term">XML</bdi> در حین ساخت آن باشد.
+  </li>
+  <li>برخی از کلاس‌های مورد نظر برای بارگذاری پیدا نشدند. این کلاس‌ها در [<bdi dir="ltr" class="odt-ltr-term">WEB-INF/classes</bdi>] و [<bdi dir="ltr" class="odt-ltr-term">WEB-INF/lib</bdi>] جستجو می‌شوند. به طور کلی باید بررسی کنید که کلاس‌های لازم موجود هستند و املای کلاس‌هایی را که در فایل [<bdi dir="ltr" class="odt-ltr-term">web.xml</bdi>] اعلام شده‌اند، تأیید کنید.
+  </li>
+</ul>
+
+<p>سروری که از <bdi dir="ltr" class="odt-ltr-term">Eclipse</bdi> راه‌اندازی شده است، پیکربندی یکسانی با سرور نصب‌شده در بخش<a href="#installtomcat55"><u><span style="color: #0563c1"> 2.2</span></u></a>، صفحه<a href="#installtomcat55"><u><span style="color: #0563c1"> 5</span></u></a> ندارد. برای بررسی این موضوع، بیایید با استفاده از یک مرورگر وب، <bdi dir="ltr" class="odt-ltr-term">URL</bdi> [<bdi dir="ltr" class="odt-ltr-term">http://localhost:8080</bdi>] را درخواست کنیم:</p>
+<p><img src="images/100000000000015D000000FEB7A5B628.png" width="244" height="178" style="width:6.459cm;height:4.701cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000015D000000FEB7A5B628.png" /></p>
+<p>این پاسخ نشان‌دهنده از کار افتادن سرور نیست، بلکه نشان می‌دهد که منبعی که از آن درخواست شده در دسترس نیست. با ادغام سرور <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> در <bdi dir="ltr" class="odt-ltr-term">Eclipse</bdi>، این منابع، پروژه‌های وب خواهند بود. ما بعداً به این موضوع خواهیم پرداخت. فعلاً، بیایید <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> را متوقف کنیم:</p>
+<p><img src="images/10000000000002140000011F3F3C3A8F.png" width="372" height="201" style="width:9.85cm;height:5.309cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002140000011F3F3C3A8F.png" /></p>
+<p><span id="eclipse-tomcat-conftomcat" name="eclipse-tomcat-conftomcat" class="odt-bookmark-anchor"></span>حالت عملیاتی قبلی را می‌توان تغییر داد. بیایید به نمای [<bdi dir="ltr" class="odt-ltr-term">Servers</bdi>] بازگردیم و روی سرور <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> دوبار کلیک کنیم تا به ویژگی‌های آن دسترسی پیدا کنیم:</p>
+<table dir="rtl" class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><img src="images/100000000000012B0000005421B2C8B7.png" width="209" height="59" style="display:inline-block; margin:4px;width:5.54cm;height:1.559cm;" class="odt-zoomable" data-zoom-src="images/100000000000012B0000005421B2C8B7.png" /></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><img src="images/100000000000028C000001F20C548765.png" width="326" height="249" style="display:inline-block; margin:4px;width:8.625cm;height:6.588cm;" class="odt-zoomable" data-zoom-src="images/100000000000028C000001F20C548765.png" /></td></tr></table>
+
+<p>کادر تیک [1] مسئول رفتار قبلی است. وقتی تیک خورده باشد، برنامه‌های وب توسعه یافته در اکلیپس در فایل‌های پیکربندی سرور تامکت مربوطه اعلام نمی‌شوند، بلکه در فایل‌های پیکربندی جداگانه قرار می‌گیرند. در نتیجه، برنامه‌های تعریف‌شده به‌صورت پیش‌فرض در سرور <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> – [<bdi dir="ltr" class="odt-ltr-term">admin</bdi>] و [<bdi dir="ltr" class="odt-ltr-term">manager</bdi>]، که دو برنامهٔ مفید هستند – در دسترس نیستند. بنابراین، تیک [1] را برداشته و <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> را مجدداً راه‌اندازی می‌کنیم:</p>
+<table dir="rtl" class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><img src="images/10000000000001B40000007B9C70A7A5.png" width="305" height="86" style="display:inline-block; margin:4px;width:8.08cm;height:2.281cm;" class="odt-zoomable" data-zoom-src="images/10000000000001B40000007B9C70A7A5.png" /></td><td dir="rtl" style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: right;"><img src="images/10000000000001DE00000057E3109BE9.png" width="334" height="61" style="display:inline-block; margin:4px;width:8.849cm;height:1.61cm;" class="odt-zoomable" data-zoom-src="images/10000000000001DE00000057E3109BE9.png" /></td></tr></table>
+
+<p>پس از انجام این کار، بیایید در یک مرورگر به آدرس <bdi dir="ltr" class="odt-ltr-term">URL</bdi> [<bdi dir="ltr" class="odt-ltr-term">http://localhost:8080</bdi>] دسترسی پیدا کنیم:</p>
+<p><img src="images/100000000000016F000001686E4F1413.png" width="257" height="252" style="width:6.8cm;height:6.669cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016F000001686E4F1413.png" /></p>
+<p>ما رفتار توصیف‌شده در بخش<a href="#tomcat-manager"><u><span style="color: #0563c1"> 2.3.3</span></u></a>، صفحه<a href="#tomcat-manager"><u><span style="color: #0563c1"> 15</span></u></a> را مشاهده می‌کنیم.</p>
+<p>در مثال‌های قبلی، ما از یک مرورگر خارج از محیط اکلیپس استفاده کردیم. شما همچنین می‌توانید از یک مرورگر درون اکلیپس استفاده کنید:</p>
+<p><img src="images/100000000000017000000148CDAF2269.png" width="258" height="229" style="width:6.819cm;height:6.07cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000017000000148CDAF2269.png" /></p>
+<p>در تصویر بالا، مرورگر داخلی را انتخاب کرده‌ایم. برای راه‌اندازی آن از داخل اکلیپس، می‌توانید از آیکون زیر استفاده کنید:</p>
+<p><img src="images/100000000000008E0000006852DC8D1C.png" width="99" height="73" style="width:2.63cm;height:1.93cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000008E0000006852DC8D1C.png" /></p>
+<p>مرحله‌ای که در واقع اجرا می‌شود، همان مرچلی است که توسط گزینه [<bdi dir="ltr" class="odt-ltr-term">Window</bdi> -&gt; <bdi dir="ltr" class="odt-ltr-term">Web Browser</bdi>] انتخاب شده است. در اینجا، ما از مرورگر داخلی استفاده می‌کنیم:</p>
+<p><img src="images/100000000000026C0000006E427D019C.png" width="310" height="53" style="width:8.19cm;height:1.409cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000026C0000006E427D019C.png" /></p>
+<p>در صورت لزوم، بیایید <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> را از <bdi dir="ltr" class="odt-ltr-term">Eclipse</bdi> راه‌اندازی کنیم و <bdi dir="ltr" class="odt-ltr-term">URL</bdi> [<bdi dir="ltr" class="odt-ltr-term">http://localhost:8080</bdi>] را در [1] وارد کنیم:</p>
+<p><img src="images/10000000000001A60000011A51DADE98.png" width="296" height="197" style="width:7.819cm;height:5.219cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A60000011A51DADE98.png" /></p>
+<p>بیایید لینک [<bdi dir="ltr" class="odt-ltr-term">Tomcat Manager</bdi>] را دنبال کنیم:</p>
+<p><img src="images/10000000000001440000012036F09775.png" width="227" height="201" style="width:6.001cm;height:5.33cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001440000012036F09775.png" /></p>
+<p>از ما برای دسترسی به برنامه [<bdi dir="ltr" class="odt-ltr-term">manager</bdi>]، اعتبارنامه‌های [<bdi dir="ltr" class="odt-ltr-term">login / mot de passe</bdi>] درخواست می‌شود. بر اساس پیکربندی <bdi dir="ltr" class="odt-ltr-term">Tomcat</bdi> که قبلاً انجام دادیم، می‌توانیم [<bdi dir="ltr" class="odt-ltr-term">admin / admin</bdi>] یا [<bdi dir="ltr" class="odt-ltr-term">manager / manager</bdi>] را وارد کنیم. سپس فهرست برنامه‌های استقراریافته نمایش داده می‌شود:</p>
+<p><img src="images/10000000000002D10000008AE6C94924.png" width="505" height="97" style="width:13.351cm;height:2.559cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002D10000008AE6C94924.png" /></p>
+<p>ما می‌توانیم برنامه [<bdi dir="ltr" class="odt-ltr-term">personne</bdi>] را که ایجاد کرده‌ایم ببینیم. لینک مرتبط [<bdi dir="ltr" class="odt-ltr-term">Recharger</bdi>] بعداً مفید خواهد بود.</p>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        این آموزش دوره، نوشته شده توسط <strong>سرگئه تاه</strong>، تحت شرایط مجوز Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported</em> در دسترس عموم قرار گرفته است.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>
